@@ -1,16 +1,16 @@
 {
   "lang": "pl",
-  "logo": "Relaxdam",
+  "logo": "Relaxdam Wellness Club",
   "navigation": "Nawigacja",
-  "title": "Salon masażu Relaxdam",
-  "description": "Oferujemy masaże premium, w tym klasyczny, twarzy, relaksacyjny oraz stóp w Rotterdamie. Zarezerwuj swój seans już teraz!",
+  "title": "Relaxdam Wellness Club – przestrzeń zdrowia i harmonii",
+  "description": "Relaxdam Wellness Club w Dordrecht to przyjazne miejsce, w którym zadbasz o ciało i dobre samopoczucie. Oferujemy masaże, pilates, jogę i relaks w ciepłej atmosferze. Odkryj z nami swoją drogę do równowagi!",
   "headerImgAlt": "Ręce wykonujące relaksujący masaż pleców w ciepłej atmosferze z delikatnym, rozproszonym światłem w tle.",
   "parallaxImgAlt": "Relaksujący masaż",
-  "header": "Oferujemy różnorodne masaże olejkowe w ciepłej i przyjaznej atmosferze",
-  "info1": "W salonie masażu Relaxdam zapewniamy spokojną przystań, w której można uwolnić się od codziennego stresu i odprężyć. Nasze menu zabiegów obejmuje szeroki wachlarz masaży, od klasycznego relaksacyjnego i sportowego, po rewitalizującą aromaterapię. Każdy zabieg wykonywany jest przy użyciu wysokiej jakości olejków w ciepłej, domowej atmosferze.",
-  "info2": "Nasi doświadczeni terapeuci dbają o to, aby każda sesja pozostawiała Cię zrelaksowanym i odświeżonym, umożliwiając pełne korzystanie z kojących zalet terapii masażu.",
-  "info3": "Przyjdź i odkryj chwilę spokoju w Relaxdam – miejscu, gdzie relaks spotyka się z dobrostanem.",
-  "servicesTitle": "Nasze usługi",
+  "header": "Relaxdam – Twoja przestrzeń zdrowia, ruchu i relaksu",
+  "info1": "Relaxdam Wellness Club to miejsce, w którym dbanie o siebie staje się przyjemną częścią codzienności. Stworzyliśmy przestrzeń, w której możesz odzyskać siły, odprężyć się i poświęcić uwagę swojemu ciału. Nasza oferta łączy profesjonalne masaże z zajęciami pilatesu i jogi.",
+  "info2": "Wierzymy, że prawdziwe dobre samopoczucie zaczyna się od równowagi ciała i umysłu. Dlatego oferujemy zarówno indywidualne zabiegi, jak i zajęcia w małych grupach, w których każdy może czuć się swobodnie i otrzymać indywidualne wskazówki instruktora.",
+  "info3": "Zapraszamy do Relaxdam Wellness Club – miejsca, w którym ruch spotyka się z relaksem, a dbanie o siebie staje się stylem życia.",
+  "servicesTitle": "Nasze usługi i zajęcia",
   "classicMassageTitle": "Klasyczny masaż",
   "classicMassageDescription": "Doświadcz tradycyjnego masażu, który pomaga złagodzić napięcie mięśni, poprawić krążenie i zapewnić ogólne odprężenie. Idealny wybór dla tych, którzy chcą uwolnić się od codziennego stresu.",
   "facialMassageTitle": "Masaż twarzy",
@@ -19,14 +19,12 @@
   "relaxationMassageDescription": "Nasz masaż relaksacyjny koncentruje się na głębokim odprężeniu, pomagając uwolnić stres i poprawić jasność umysłu. Doskonały wybór na zakończenie intensywnego dnia.",
   "footMassageTitle": "Masaż stóp",
   "footMassageDescription": "Terapia masażu stóp, która łagodzi napięcie i poprawia krążenie. Idealna dla osób spędzających cały dzień na nogach lub każdego, kto szuka relaksującej ucieczki.",
-
   "antiCelluliteMassageTitle": "Masaż antycellulitowy",
   "antiCelluliteMassageDescription": "Ukierunkowany masaż poprawiający strukturę skóry, pobudzający krążenie i redukujący widoczność cellulitu. Idealny do modelowania sylwetki i poprawy jędrności skóry.",
   "lymphaticDrainageMassageTitle": "Masaż limfatyczny",
   "lymphaticDrainageMassageDescription": "Delikatna technika masażu wspierająca układ limfatyczny, redukująca obrzęki, wspomagająca detoksykację organizmu i poprawę samopoczucia. Idealny dla osób szukających lekkości i równowagi.",
   "therapeuticMassageTitle": "Masaż leczniczy",
   "therapeuticMassageDescription": "Masaż leczniczy skoncentrowany na łagodzeniu bólu mięśni, napięcia i dolegliwości fizycznych. Dostosowany indywidualnie, wspiera regenerację i poprawę mobilności.",
-  
   "pricelistTitle": "Cennik",
   "classicMassagePrice": "30 EUR za 30 min, 55 EUR za 60 min",
   "facialMassagePrice": "30 EUR za 30 min, 60 EUR za 60 min",
@@ -35,27 +33,21 @@
   "antiCelluliteMassagePrice": "35 EUR za 30 min, 65 EUR za 60 min",
   "lymphaticDrainageMassagePrice": "40 EUR za 30 min, 70 EUR za 60 min",
   "therapeuticMassagePrice": "45 EUR za 30 min, 75 EUR za 60 min",
-
   "nameLabel": "Imię",
   "namePlaceholder": "Twoje imię",
   "emailLabel": "Email",
   "emailPlaceholder": "Twój adres email",
-  "phoneLabel": "Numer telefonu",
+  "phoneLabel": "Telefon",
   "phonePlaceholder": "06.......",
   "preferredDateLabel": "Preferowana data",
   "timeSlotLabel": "Godzina",
   "submitButtonText": "Wyślij",
-  
   "customerFeedback": "Opinie klientów",
   "leaveAFeedback": "Zostaw opinię",
-
   "contactUs": "Skontaktuj się z nami",
   "addressLabel": "Adres",
-  "phoneLabel": "Telefon",
-  "emailLabel": "Email",
   "googleMapsLabel": "Znajdź nas na Google Maps",
   "viewLocation": "Zobacz lokalizację",
-  
   "languageSelectorTitle": "Wybierz język",
   "currentLanguage": "Polski",
   "titleEnglish": "Angielski",
@@ -63,7 +55,6 @@
   "titleUkrainian": "Ukraiński",
   "titleRussian": "Rosyjski",
   "titlePolish": "Polski",
-
   "aboutUsId": "o-nas",
   "aboutUs": "O nas",
   "servicesId": "uslugi",
@@ -76,17 +67,89 @@
   "contact": "Kontakt",
   "bookNowId": "zarezerwuj",
   "bookNow": "Zarezerwuj",
-
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
-  "address": "Rotterdam",
-
+  "address": "Hellingen 21, 3311 GZ Dordrecht",
   "blog": {
     "blog": "Blog",
-    "title": "Blog Salonu Masażu",
+    "title": "Blog Relaxdam Wellness Club",
     "subtitle": "Twój przewodnik po świecie masażu i wellness",
     "intro": "Witaj na naszej stronie blogowej! Znajdziesz tu pomocne wskazówki dotyczące samoopieki, informacje o różnych rodzajach masażu oraz sekrety relaksu dla nowoczesnego tempa życia.",
     "articles": [
+      {
+        "title": "Pilates: sekret silnego ciała, dobrej postawy i harmonii",
+        "content": [
+          "Pilates to coś więcej niż zwykłe ćwiczenia. To system treningowy, który pomaga wzmocnić mięśnie, poprawić postawę, rozwinąć elastyczność i lepiej poczuć własne ciało. Dzięki połączeniu kontrolowanych ruchów, prawidłowego oddychania i koncentracji pilates jest odpowiedni dla osób o różnym poziomie sprawności."
+        ],
+        "sections": [
+          {
+            "heading": "Dlaczego warto spróbować pilatesu?",
+            "points": [
+              "Silniejsze mięśnie: ćwiczenia pomagają wzmacniać mięśnie brzucha, pleców i całego ciała.",
+              "Lepsza postawa: regularne zajęcia wspierają prawidłową postawę i kontrolę nad ciałem.",
+              "Elastyczność i mobilność: płynne ruchy pomagają poprawić ruchomość stawów i elastyczność mięśni.",
+              "Kontrola i równowaga: pilates rozwija koordynację, równowagę i świadomość ruchu.",
+              "Mniej napięcia: koncentracja na oddechu i ruchu pomaga oderwać się od codziennego stresu."
+            ]
+          },
+          {
+            "heading": "Dla kogo jest pilates?",
+            "points": [
+              "Dla osób, które chcą wzmocnić mięśnie i poprawić kondycję.",
+              "Dla osób spędzających dużo czasu w pozycji siedzącej.",
+              "Dla początkujących, którzy szukają komfortowego sposobu na rozpoczęcie ćwiczeń.",
+              "Dla każdego, kto chce połączyć aktywność fizyczną z troską o siebie."
+            ]
+          },
+          {
+            "heading": "Dlaczego wybieramy małe grupy?",
+            "points": [
+              "Do 10 uczestników w grupie.",
+              "Więcej indywidualnej uwagi instruktora.",
+              "Komfortowa i przyjazna atmosfera.",
+              "Możliwość ćwiczenia we własnym tempie."
+            ]
+          }
+        ],
+        "closing": "Rozpocznij swoją przygodę z pilatesem razem z Relaxdam Wellness Club! Zrób pierwszy krok w stronę silniejszego, bardziej elastycznego i świadomego ciała."
+      },
+      {
+        "title": "Joga: znajdź równowagę między ciałem a umysłem",
+        "content": [
+          "We współczesnym świecie pełnym pośpiechu i codziennych obowiązków bardzo ważne jest znalezienie czasu dla siebie. Joga to doskonały sposób, aby zwolnić tempo, odzyskać wewnętrzną równowagę i poświęcić uwagę swojemu ciału. Połączenie ruchu, oddechu i koncentracji pomaga osiągnąć harmonię fizyczną i emocjonalną."
+        ],
+        "sections": [
+          {
+            "heading": "Jakie korzyści daje joga?",
+            "points": [
+              "Elastyczność: regularna praktyka stopniowo poprawia elastyczność ciała.",
+              "Wewnętrzny spokój: ćwiczenia oddechowe i koncentracja sprzyjają relaksacji.",
+              "Lepsza równowaga: pozycje jogi rozwijają równowagę i koordynację.",
+              "Wzmocnienie mięśni: wiele asan pomaga wzmacniać mięśnie całego ciała.",
+              "Uważność: joga uczy lepiej odczuwać ciało i słuchać jego potrzeb."
+            ]
+          },
+          {
+            "heading": "Czy joga jest odpowiednia dla początkujących?",
+            "points": [
+              "Tak! Aby zacząć, nie potrzeba wcześniejszego doświadczenia.",
+              "Ćwiczenia można dostosować do indywidualnych możliwości.",
+              "Każdy uczestnik może ćwiczyć we własnym tempie.",
+              "Najważniejsza jest chęć poświęcenia czasu sobie i swojemu samopoczuciu."
+            ]
+          },
+          {
+            "heading": "Joga w Relaxdam Wellness Club",
+            "points": [
+              "Zajęcia w małych grupach do 10 osób.",
+              "Przytulna atmosfera sprzyjająca komfortowej praktyce.",
+              "Indywidualna uwaga instruktora dla każdego uczestnika.",
+              "Możliwość połączenia jogi z masażem i innymi zabiegami wellness."
+            ]
+          }
+        ],
+        "closing": "Podaruj sobie czas na harmonię i regenerację. Dołącz do zajęć jogi w Relaxdam Wellness Club i odkryj przyjemność świadomego ruchu."
+      },
       {
         "title": "Marcowy masaż: świeży start dla Twojego ciała",
         "content": [
@@ -209,6 +272,11 @@
       }
     ],
     "closing_note": "Śledź nasze aktualizacje i dziel się artykułami z przyjaciółmi! Twoje zdrowie i komfort są dla nas priorytetem."
-  }
-
+  },
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates to skuteczny sposób na wzmocnienie mięśni, poprawę postawy, rozwijanie elastyczności i lepszą kontrolę nad własnym ciałem. Zajęcia grupowe odbywają się w małych grupach do 10 osób, dzięki czemu instruktor może poświęcić uwagę każdemu uczestnikowi. Odpowiednie zarówno dla początkujących, jak i osób z doświadczeniem.",
+  "yogaTitle": "Joga",
+  "yogaDescription": "Odkryj harmonię ciała i umysłu dzięki jodze. Ćwiczenia oddechowe, płynne ruchy i pozycje pomagają rozwijać elastyczność, poprawiać równowagę i odnaleźć wewnętrzny spokój. Zajęcia odbywają się w małych grupach do 10 osób, w spokojnej i przyjaznej atmosferze. Odpowiednie dla osób na różnych poziomach zaawansowania.",
+  "groupClassesTitle": "Zajęcia w małych grupach",
+  "groupClassesDescription": "Obecnie tworzymy grupy pilatesu i jogi liczące maksymalnie 10 osób. Cenimy indywidualne podejście: małe grupy oznaczają więcej uwagi instruktora, przyjazną atmosferę i możliwość rozwijania się we własnym tempie."
 }

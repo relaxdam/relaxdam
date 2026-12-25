@@ -1,16 +1,16 @@
 {
   "lang": "en",
   "navigation": "Navigation",
-  "logo": "Relaxdam",
-  "title": "Relaxdam Massage salon",
-  "description": "Offering premium massages including classic, facial, relaxation, and foot massage in Rotterdam. Book your session now!",
+  "logo": "Relaxdam Wellness Club",
+  "title": "Relaxdam Wellness Club – space for health and harmony",
+  "description": "Relaxdam Wellness Club in Dordrecht is a welcoming space for caring for your body and wellbeing. Enjoy massage, Pilates, yoga and relaxation in a warm atmosphere. Discover your path to balance with us!",
   "headerImgAlt": "Hands giving a relaxing back massage in a warm atmosphere with soft glowing lights in the background.",
   "parallaxImgAlt": "Relaxing massage",
-  "header": "We offer a variety of oil massages in a warm and inviting atmosphere",
-  "info1": "At Relaxdam Massage Salon, we offer a peaceful retreat where you can escape from daily stress and unwind. Our menu of treatments includes a range of massages, from classic relaxation and sports massages to rejuvenating aromatherapy. Each therapy is performed with high-quality oils in a warm, homely atmosphere.",
-  "info2": "Our skilled therapists ensure that every session leaves you feeling relaxed and refreshed, making it easy for you to experience the soothing benefits of massage therapy.",
-  "info3": "Come and discover a moment of tranquility at Relaxdam – where relaxation and well-being meet.",
-  "servicesTitle": "Our Services",
+  "header": "Relaxdam – your space for wellbeing, movement and relaxation",
+  "info1": "Relaxdam Wellness Club is a place where self-care becomes a pleasant part of everyday life. We have created a welcoming space where you can recharge, relax and give your body the attention it deserves. Our services combine professional massage with Pilates and yoga classes.",
+  "info2": "We believe true wellbeing begins with balance between body and mind. That is why we offer both individual treatments and small group classes where everyone can feel comfortable and receive personal guidance from the instructor.",
+  "info3": "We invite you to Relaxdam Wellness Club – where movement meets relaxation and self-care becomes a way of life.",
+  "servicesTitle": "Our services and classes",
   "classicMassageTitle": "Classic Massage",
   "classicMassageDescription": "Experience a traditional massage designed to relieve muscle tension, improve circulation, and promote overall relaxation. Ideal for those seeking relief from everyday stress.",
   "facialMassageTitle": "Facial Massage",
@@ -19,14 +19,12 @@
   "relaxationMassageDescription": "Our Relaxation Massage focuses on deep relaxation, helping to release stress and promote mental clarity. A perfect choice to unwind after a busy day.",
   "footMassageTitle": "Foot Massage",
   "footMassageDescription": "A therapeutic foot massage designed to relieve tension and improve circulation. Perfect for those on their feet all day or anyone looking for a relaxing escape.",
-
   "antiCelluliteMassageTitle": "Anti-Cellulite Massage",
   "antiCelluliteMassageDescription": "A targeted massage designed to improve skin texture, stimulate circulation, and reduce the appearance of cellulite. Ideal for body contouring and boosting skin firmness.",
   "lymphaticDrainageMassageTitle": "Lymphatic Drainage Massage",
   "lymphaticDrainageMassageDescription": "A gentle massage technique that supports the lymphatic system, helps reduce swelling, detoxify the body, and improve overall well-being. Perfect for those seeking lightness and balance.",
   "therapeuticMassageTitle": "Therapeutic Massage",
   "therapeuticMassageDescription": "A therapeutic massage focused on relieving muscle pain, tension, and physical discomfort. Tailored to individual needs, it helps improve mobility and support recovery.",
-
   "classicMassagePrice": "30 EUR for 30 min, 55 EUR for 60 min",
   "facialMassagePrice": "30 EUR for 30 min, 60 EUR for 60 min",
   "relaxationMassagePrice": "30 EUR for 30 min, 55 EUR for 60 min",
@@ -34,27 +32,21 @@
   "antiCelluliteMassagePrice": "35 EUR for 30 min, 65 EUR for 60 min",
   "lymphaticDrainageMassagePrice": "40 EUR for 30 min, 70 EUR for 60 min",
   "therapeuticMassagePrice": "45 EUR for 30 min, 75 EUR for 60 min",
-
   "nameLabel": "Name",
   "namePlaceholder": "Your name",
   "emailLabel": "Email",
   "emailPlaceholder": "Your email address",
-  "phoneLabel": "Phone number",
+  "phoneLabel": "Phone",
   "phonePlaceholder": "06.......",
   "preferredDateLabel": "Preferred Date",
   "timeSlotLabel": "Time slot",
   "submitButtonText": "Submit",
-
   "customerFeedback": "Customer Feedback",
   "leaveAFeedback": "Leave a feedback",
-
   "contactUs": "Contact Us",
   "addressLabel": "Address",
-  "phoneLabel": "Phone",
-  "emailLabel": "Email",
   "googleMapsLabel": "Find us on Google Maps",
   "viewLocation": "View Location",
-
   "languageSelectorTitle": "Select a language",
   "currentLanguage": "English",
   "titleEnglish": "English",
@@ -62,7 +54,6 @@
   "titleUkrainian": "Ukrainian",
   "titleRussian": "Russian",
   "titlePolish": "Polish",
-
   "aboutUsId": "about-us",
   "aboutUs": "About Us",
   "servicesId": "services",
@@ -75,17 +66,89 @@
   "contact": "Contact",
   "bookNowId": "book-now",
   "bookNow": "Book Now",
-
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
-  "address": "Rotterdam",
-
+  "address": "Dordrecht",
   "blog": {
     "blog": "Blog",
-    "title": "Massage Salon Blog",
+    "title": "Relaxdam Wellness Club Blog",
     "subtitle": "Your guide to the world of massage and wellness",
     "intro": "Welcome to our blog page! Here you will find helpful self-care tips, information about various types of massage, and relaxation secrets for the modern pace of life.",
     "articles": [
+      {
+        "title": "Pilates: the secret to a stronger body, better posture and balance",
+        "content": [
+          "Pilates is more than just exercise. It is a training method that helps strengthen muscles, improve posture, develop flexibility and build a better connection with your body. Combining controlled movements, proper breathing and concentration, Pilates is suitable for people with different fitness levels."
+        ],
+        "sections": [
+          {
+            "heading": "Why try Pilates?",
+            "points": [
+              "Stronger muscles: exercises help strengthen the abdominal, back and whole-body muscles.",
+              "Better posture: regular practice supports healthy posture and body control.",
+              "Flexibility and mobility: flowing movements help improve joint mobility and muscle flexibility.",
+              "Control and balance: Pilates develops coordination, balance and mindful movement.",
+              "Less tension: focusing on breathing and movement helps you switch off from everyday stress."
+            ]
+          },
+          {
+            "heading": "Who is Pilates for?",
+            "points": [
+              "Anyone who wants to strengthen their muscles and improve fitness.",
+              "People who spend a lot of time sitting.",
+              "Beginners looking for a comfortable way to start exercising.",
+              "Anyone who wants to combine physical activity with self-care."
+            ]
+          },
+          {
+            "heading": "Why do we keep our groups small?",
+            "points": [
+              "Up to 10 participants per group.",
+              "More individual attention from the instructor.",
+              "A comfortable and friendly atmosphere.",
+              "The opportunity to practise at your own pace."
+            ]
+          }
+        ],
+        "closing": "Start discovering Pilates with Relaxdam Wellness Club! Take the first step towards a stronger, more flexible and more mindful body."
+      },
+      {
+        "title": "Yoga: find balance between body and mind",
+        "content": [
+          "In today's busy world, it is important to make time for yourself. Yoga is a wonderful way to slow down, restore inner balance and pay attention to your body. Combining movement, breathing and concentration helps create harmony between physical and emotional wellbeing."
+        ],
+        "sections": [
+          {
+            "heading": "What are the benefits of yoga?",
+            "points": [
+              "Flexibility: regular practice gradually improves flexibility.",
+              "Inner calm: breathing exercises and concentration encourage relaxation.",
+              "Better balance: yoga poses develop balance and coordination.",
+              "Stronger muscles: many yoga poses help strengthen the whole body.",
+              "Mindfulness: yoga teaches you to listen to your body and its needs."
+            ]
+          },
+          {
+            "heading": "Is yoga suitable for beginners?",
+            "points": [
+              "Yes! No previous experience is needed to get started.",
+              "Exercises can be adapted to individual abilities.",
+              "Everyone can move at their own pace.",
+              "The most important thing is wanting to make time for yourself and your wellbeing."
+            ]
+          },
+          {
+            "heading": "Yoga at Relaxdam Wellness Club",
+            "points": [
+              "Classes in small groups of up to 10 people.",
+              "A welcoming atmosphere for comfortable practice.",
+              "Personal attention from the instructor.",
+              "The opportunity to combine yoga with massage and other wellness treatments."
+            ]
+          }
+        ],
+        "closing": "Give yourself time for harmony and renewal. Join yoga classes at Relaxdam Wellness Club and discover the pleasure of mindful movement."
+      },
       {
         "title": "March Massage: A Fresh Start for Your Body",
         "content": [
@@ -208,7 +271,12 @@
       }
     ],
     "closing_note": "Stay tuned for updates and share articles with your friends! Your health and comfort are our priority."
-  }
-
+  },
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates is an effective way to strengthen your muscles, improve posture, develop flexibility and gain better control of your body. Our small group classes have up to 10 participants, allowing the instructor to give everyone personal attention. Suitable for beginners and experienced participants alike.",
+  "yogaTitle": "Yoga",
+  "yogaDescription": "Discover harmony between body and mind through yoga. Breathing practices, flowing movements and poses help develop flexibility, improve balance and find inner calm. Classes take place in small groups of up to 10 people in a peaceful, friendly atmosphere. Suitable for different experience levels.",
+  "groupClassesTitle": "Small group classes",
+  "groupClassesDescription": "We are currently forming Pilates and yoga groups of up to 10 participants. We value a personal approach: small groups mean more attention from the instructor, a welcoming atmosphere and the freedom to progress at your own pace.",
+  "pricelistTitle": "Price list"
 }
-

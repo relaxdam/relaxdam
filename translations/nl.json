@@ -1,16 +1,16 @@
 {
   "lang": "nl",
-  "logo": "Relaxdam",
+  "logo": "Relaxdam Wellness Club",
   "navigation": "Navigatie",
-  "title": "Relaxdam Massagesalon",
-  "description": "Wij bieden premium massages, inclusief klassieke, gezichts-, ontspannings- en voetmassages in Rotterdam. Boek nu uw sessie!",
+  "title": "Relaxdam Wellness Club – ruimte voor gezondheid en harmonie",
+  "description": "Relaxdam Wellness Club in Dordrecht is een fijne plek om goed voor lichaam en welzijn te zorgen. Geniet van massages, pilates, yoga en ontspanning in een warme sfeer. Ontdek samen met ons jouw weg naar balans!",
   "headerImgAlt": "Handen die een ontspannende rugmassage geven in een warme sfeer met zachte, gloeiende lichten op de achtergrond.",
   "parallaxImgAlt": "Ontspannende massage",
-  "header": "Wij bieden een verscheidenheid aan oliemassages in een warme en uitnodigende sfeer",
-  "info1": "Bij Relaxdam Massage Salon bieden we een rustige oase waar je kunt ontsnappen aan dagelijkse stress en tot rust kunt komen. Ons behandelingsmenu omvat een reeks massages, van klassieke ontspanning- en sportmassages tot verjongende aromatherapie. Elke therapie wordt uitgevoerd met hoogwaardige oliën in een warme, huiselijke sfeer.",
-  "info2": "Onze deskundige therapeuten zorgen ervoor dat elke sessie je ontspannen en verfrist achterlaat, zodat je gemakkelijk de kalmerende voordelen van massage therapie kunt ervaren.",
-  "info3": "Kom en ontdek een moment van rust bij Relaxdam – waar ontspanning en welzijn samenkomen.",
-  "servicesTitle": "Onze Diensten",
+  "header": "Relaxdam – jouw plek voor welzijn, beweging en ontspanning",
+  "info1": "Relaxdam Wellness Club is een plek waar goed voor jezelf zorgen een fijn onderdeel van het dagelijks leven wordt. We hebben een warme omgeving gecreëerd waar je nieuwe energie kunt opdoen, ontspannen en aandacht aan je lichaam kunt geven. Ons aanbod combineert professionele massages met pilates- en yogalessen.",
+  "info2": "Wij geloven dat welzijn begint bij balans tussen lichaam en geest. Daarom bieden we zowel individuele behandelingen als lessen in kleine groepen, waar iedereen zich prettig voelt en persoonlijke begeleiding van de docent krijgt.",
+  "info3": "Je bent welkom bij Relaxdam Wellness Club – waar beweging en ontspanning samenkomen en goed voor jezelf zorgen een levensstijl wordt.",
+  "servicesTitle": "Onze diensten en lessen",
   "classicMassageTitle": "Klassieke Massage",
   "classicMassageDescription": "Ervaar een traditionele massage die is ontworpen om spierpijn te verlichten, de circulatie te verbeteren en algehele ontspanning te bevorderen. Ideaal voor wie verlichting zoekt van dagelijkse stress.",
   "facialMassageTitle": "Gezichts Massage",
@@ -19,14 +19,12 @@
   "relaxationMassageDescription": "Onze Ontspanningsmassage richt zich op diepe ontspanning, helpt stress los te laten en bevordert mentale helderheid. De perfecte keuze om tot rust te komen na een drukke dag.",
   "footMassageTitle": "Voetmassage",
   "footMassageDescription": "Een therapeutische voetmassage die is ontworpen om spanning te verlichten en de circulatie te verbeteren. Perfect voor wie de hele dag op hun voeten staat of gewoon op zoek is naar een ontspannende ontsnapping.",
-  
   "antiCelluliteMassageTitle": "Anti-cellulite massage",
   "antiCelluliteMassageDescription": "Een gerichte massage die de huidstructuur verbetert, de bloedsomloop stimuleert en de zichtbaarheid van cellulite vermindert. Ideaal voor lichaamscontouring en het verbeteren van de huidstevigheid.",
   "lymphaticDrainageMassageTitle": "Lymfedrainage massage",
   "lymphaticDrainageMassageDescription": "Een zachte massagetechniek die het lymfestelsel ondersteunt, zwellingen vermindert, het lichaam helpt ontgiften en het algehele welzijn verbetert. Perfect voor wie lichtheid en balans zoekt.",
   "therapeuticMassageTitle": "Therapeutische massage",
   "therapeuticMassageDescription": "Een therapeutische massage gericht op het verlichten van spierpijn, spanning en lichamelijk ongemak. Afgestemd op individuele behoeften en ondersteunend bij herstel en mobiliteit.",
-
   "pricelistTitle": "Prijslijst",
   "classicMassagePrice": "30 EUR voor 30 min, 55 EUR voor 60 min",
   "facialMassagePrice": "30 EUR voor 30 min, 60 EUR voor 60 min",
@@ -35,27 +33,21 @@
   "antiCelluliteMassagePrice": "35 EUR voor 30 min, 65 EUR voor 60 min",
   "lymphaticDrainageMassagePrice": "40 EUR voor 30 min, 70 EUR voor 60 min",
   "therapeuticMassagePrice": "45 EUR voor 30 min, 75 EUR voor 60 min",
-
   "nameLabel": "Naam",
   "namePlaceholder": "Uw naam",
-  "emailLabel": "Email",
+  "emailLabel": "E-mail",
   "emailPlaceholder": "Uw emailadres",
-  "phoneLabel": "Telefoonnummer",
+  "phoneLabel": "Telefoon",
   "phonePlaceholder": "06.......",
   "preferredDateLabel": "Voorkeursdatum",
   "timeSlotLabel": "Tijdslot",
   "submitButtonText": "Verzenden",
-  
   "customerFeedback": "Feedback van klanten",
   "leaveAFeedback": "Laat een Beoordeling Achter",
-
   "contactUs": "Neem contact met ons op",
   "addressLabel": "Adres",
-  "phoneLabel": "Telefoon",
-  "emailLabel": "E-mail",
   "googleMapsLabel": "Vind ons op Google Maps",
   "viewLocation": "Bekijk Locatie",
-  
   "languageSelectorTitle": "Selecteer een taal",
   "currentLanguage": "Nederlands",
   "titleEnglish": "Engels",
@@ -63,7 +55,6 @@
   "titleUkrainian": "Oekraïens",
   "titleRussian": "Russisch",
   "titlePolish": "Pools",
-
   "aboutUsId": "over-ons",
   "aboutUs": "Over ons",
   "servicesId": "diensten",
@@ -76,17 +67,89 @@
   "contact": "Contact",
   "bookNowId": "boek-nu",
   "bookNow": "Boek Nu",
-  
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
-  "address": "Rotterdam",
-
+  "address": "Hellingen 21, 3311 GZ Dordrecht",
   "blog": {
     "blog": "Blog",
-    "title": "Massagesalon Blog",
+    "title": "Blog van Relaxdam Wellness Club",
     "subtitle": "Jouw gids naar de wereld van massage en welzijn",
     "intro": "Welkom op onze blogpagina! Hier vind je nuttige zelfzorgtips, informatie over verschillende soorten massages en ontspanningsgeheimen voor het moderne levenstempo.",
     "articles": [
+      {
+        "title": "Pilates: het geheim van een sterk lichaam, een goede houding en balans",
+        "content": [
+          "Pilates is meer dan alleen lichaamsbeweging. Het is een trainingsmethode die helpt spieren te versterken, de houding te verbeteren, flexibiliteit te ontwikkelen en je lichaam beter te leren voelen. Door gecontroleerde bewegingen te combineren met de juiste ademhaling en concentratie is pilates geschikt voor verschillende fitnessniveaus."
+        ],
+        "sections": [
+          {
+            "heading": "Waarom pilates proberen?",
+            "points": [
+              "Sterkere spieren: oefeningen helpen de buik-, rug- en alle andere spieren te versterken.",
+              "Betere houding: regelmatig trainen ondersteunt een goede houding en lichaamscontrole.",
+              "Flexibiliteit en mobiliteit: vloeiende bewegingen helpen de beweeglijkheid van gewrichten en spieren te verbeteren.",
+              "Controle en balans: pilates ontwikkelt coördinatie, evenwicht en bewust bewegen.",
+              "Minder spanning: aandacht voor ademhaling en beweging helpt dagelijkse stress los te laten."
+            ]
+          },
+          {
+            "heading": "Voor wie is pilates geschikt?",
+            "points": [
+              "Iedereen die spieren wil versterken en de conditie wil verbeteren.",
+              "Mensen die veel tijd zittend doorbrengen.",
+              "Beginners die op een prettige manier willen beginnen met bewegen.",
+              "Iedereen die lichaamsbeweging wil combineren met zelfzorg."
+            ]
+          },
+          {
+            "heading": "Waarom kiezen we voor kleine groepen?",
+            "points": [
+              "Maximaal 10 deelnemers per groep.",
+              "Meer persoonlijke aandacht van de docent.",
+              "Een comfortabele en vriendelijke sfeer.",
+              "De mogelijkheid om in je eigen tempo te oefenen."
+            ]
+          }
+        ],
+        "closing": "Ontdek pilates samen met Relaxdam Wellness Club! Zet de eerste stap naar een sterker, soepeler en bewuster lichaam."
+      },
+      {
+        "title": "Yoga: vind balans tussen lichaam en geest",
+        "content": [
+          "In de drukke wereld van vandaag is het belangrijk om tijd voor jezelf te maken. Yoga is een fijne manier om te vertragen, je innerlijke balans te herstellen en aandacht aan je lichaam te geven. De combinatie van beweging, ademhaling en concentratie brengt lichamelijk en emotioneel welzijn in harmonie."
+        ],
+        "sections": [
+          {
+            "heading": "Wat zijn de voordelen van yoga?",
+            "points": [
+              "Flexibiliteit: regelmatig oefenen verbetert geleidelijk de flexibiliteit van je lichaam.",
+              "Innerlijke rust: ademhalingsoefeningen en concentratie helpen ontspannen.",
+              "Betere balans: yogahoudingen ontwikkelen evenwicht en coördinatie.",
+              "Sterkere spieren: veel yogahoudingen helpen de spieren in het hele lichaam versterken.",
+              "Bewustzijn: yoga leert je beter naar je lichaam en je behoeften te luisteren."
+            ]
+          },
+          {
+            "heading": "Is yoga geschikt voor beginners?",
+            "points": [
+              "Jazeker! Je hebt geen eerdere ervaring nodig om te beginnen.",
+              "Oefeningen kunnen worden aangepast aan ieders mogelijkheden.",
+              "Iedereen kan in zijn eigen tempo bewegen.",
+              "Het belangrijkste is dat je tijd wilt maken voor jezelf en je welzijn."
+            ]
+          },
+          {
+            "heading": "Yoga bij Relaxdam Wellness Club",
+            "points": [
+              "Lessen in kleine groepen van maximaal 10 personen.",
+              "Een gezellige sfeer om comfortabel te oefenen.",
+              "Persoonlijke aandacht van de docent.",
+              "De mogelijkheid om yoga te combineren met massages en andere wellnessbehandelingen."
+            ]
+          }
+        ],
+        "closing": "Gun jezelf tijd voor harmonie en herstel. Doe mee aan yogalessen bij Relaxdam Wellness Club en ontdek het plezier van bewust bewegen."
+      },
       {
         "title": "Maartmassage: Een frisse start voor je lichaam",
         "content": [
@@ -209,5 +272,11 @@
       }
     ],
     "closing_note": "Blijf op de hoogte van updates en deel artikelen met je vrienden! Jouw gezondheid en comfort zijn onze prioriteit."
-  }
+  },
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates is een effectieve manier om je spieren te versterken, je houding te verbeteren, je flexibiliteit te ontwikkelen en meer controle over je lichaam te krijgen. Onze groepslessen bestaan uit maximaal 10 deelnemers, zodat de docent iedereen persoonlijke aandacht kan geven. Geschikt voor beginners en ervaren deelnemers.",
+  "yogaTitle": "Yoga",
+  "yogaDescription": "Ontdek de harmonie tussen lichaam en geest met yoga. Ademhalingsoefeningen, vloeiende bewegingen en houdingen helpen je flexibiliteit te ontwikkelen, je balans te verbeteren en innerlijke rust te vinden. De lessen vinden plaats in kleine groepen van maximaal 10 personen, in een rustige en vriendelijke sfeer. Geschikt voor verschillende niveaus.",
+  "groupClassesTitle": "Lessen in kleine groepen",
+  "groupClassesDescription": "We zijn momenteel groepen aan het samenstellen voor pilates en yoga, met maximaal 10 deelnemers. Persoonlijke aandacht staat centraal: kleine groepen bieden meer begeleiding van de docent, een prettige sfeer en ruimte om je in je eigen tempo te ontwikkelen."
 }
