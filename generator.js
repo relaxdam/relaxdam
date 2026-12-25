@@ -1,12 +1,15 @@
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
+const translate = require('google-translate-api-x');
 
 // Paths
 const templatesDir = path.join(__dirname, 'templates');
 const translationsDir = path.join(__dirname, 'translations');
 const outputDir = path.join(__dirname, 'docs');
 const defaultLang = 'nl';
+
+
 
 // Read translations
 const translations = fs.readdirSync(translationsDir).reduce((acc, file) => {
@@ -15,6 +18,41 @@ const translations = fs.readdirSync(translationsDir).reduce((acc, file) => {
   return acc;
 }, {});
 
+
+
+async function rewriteTranslations(baseLang = 'uk') {
+  const source = translations[baseLang];
+
+  async function translateNode(node, lang) {
+    if (typeof node === 'string') {
+      if (!node.trim()) return node;
+      const res = await translate(node, { from: baseLang, to: lang });
+      return res.text;
+    }
+    if (Array.isArray(node)) {
+      return Promise.all(node.map(item => translateNode(item, lang)));
+    }
+    if (node && typeof node === 'object') {
+      const copy = {};
+      for (const [k, v] of Object.entries(node)) {
+        copy[k] = await translateNode(v, lang);
+      }
+      return copy;
+    }
+    return node;
+  }
+
+  for (const lang of Object.keys(translations)) {
+    if (lang === baseLang) continue;
+    translations[lang] = await translateNode(source, lang);
+    fs.writeFileSync(
+      path.join(translationsDir, `${lang}.json`),
+      JSON.stringify(translations[lang], null, 2),
+      'utf-8'
+    );
+  }
+}
+//rewriteTranslations();
 
 var formatXml = function (xml) {
   // https://stackoverflow.com/questions/376373/pretty-printing-xml-with-javascript

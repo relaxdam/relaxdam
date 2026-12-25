@@ -1,282 +1,297 @@
 {
-  "lang": "nl",
-  "logo": "Relaxdam Wellness Club",
+  "lang": "Groot-Brittannië",
+  "logo": "Relaxdam Body & Mind Studio",
   "navigation": "Navigatie",
-  "title": "Relaxdam Wellness Club – ruimte voor gezondheid en harmonie",
-  "description": "Relaxdam Wellness Club in Dordrecht is een fijne plek om goed voor lichaam en welzijn te zorgen. Geniet van massages, pilates, yoga en ontspanning in een warme sfeer. Ontdek samen met ons jouw weg naar balans!",
-  "headerImgAlt": "Handen die een ontspannende rugmassage geven in een warme sfeer met zachte, gloeiende lichten op de achtergrond.",
-  "parallaxImgAlt": "Ontspannende massage",
-  "header": "Relaxdam – jouw plek voor welzijn, beweging en ontspanning",
-  "info1": "Relaxdam Wellness Club is een plek waar goed voor jezelf zorgen een fijn onderdeel van het dagelijks leven wordt. We hebben een warme omgeving gecreëerd waar je nieuwe energie kunt opdoen, ontspannen en aandacht aan je lichaam kunt geven. Ons aanbod combineert professionele massages met pilates- en yogalessen.",
-  "info2": "Wij geloven dat welzijn begint bij balans tussen lichaam en geest. Daarom bieden we zowel individuele behandelingen als lessen in kleine groepen, waar iedereen zich prettig voelt en persoonlijke begeleiding van de docent krijgt.",
-  "info3": "Je bent welkom bij Relaxdam Wellness Club – waar beweging en ontspanning samenkomen en goed voor jezelf zorgen een levensstijl wordt.",
-  "servicesTitle": "Onze diensten en lessen",
-  "classicMassageTitle": "Klassieke Massage",
-  "classicMassageDescription": "Ervaar een traditionele massage die is ontworpen om spierpijn te verlichten, de circulatie te verbeteren en algehele ontspanning te bevorderen. Ideaal voor wie verlichting zoekt van dagelijkse stress.",
-  "facialMassageTitle": "Gezichts Massage",
-  "facialMassageDescription": "Een kalmerende gezichts massage die helpt spanning te verminderen, de bloedcirculatie te bevorderen en de huid te verjongen. Perfect voor wie het gezicht en de geest wil ontspannen en verfrissen.",
+  "title": "Relaxdam Body & Mind Studio",
+  "description": "Relaxdam Body & Mind Studio in Dordrecht is een ruimte voor professionele massage, Pilates en yoga. We combineren lichaamsverzorging, bewust bewegen en herstel, zodat jij je elke dag beter voelt.",
+  "headerImgAlt": "Ontspannende rugmassage in een gezellige sfeer.",
+  "parallaxImgAlt": "Professionele massage voor ontspanning en herstel.",
+  "header": "Een ruimte voor lichaamsverzorging, beweging en innerlijke balans",
+  "info1": "Relaxdam Body & Mind Studio is een ruimte gecreëerd om voor uw lichaam en welzijn te zorgen. Wij bieden professionele massage-, pilates- en yogalessen, die helpen de kracht te herstellen, spanning te verlichten en een actieve en gezonde levensstijl te behouden.",
+  "info2": "Wij geloven dat een goede gezondheid begint met een balans tussen fysieke activiteit en rust. Daarom combineren wij een individuele benadering van elke cliënt, professionele massage en lessen in kleine groepen, waar iedereen zich op zijn gemak kan voelen en de juiste aandacht krijgt.",
+  "info3": "Wij nodigen je uit in Relaxdam Body & Mind Studio – een plek waar professionele massage wordt gecombineerd met bewuste beweging, en zelfzorg een aangenaam onderdeel van het leven wordt.",
+  "servicesTitle": "Onze diensten",
+  "classicMassageTitle": "Klassieke massage",
+  "classicMassageDescription": "Klassieke massage helpt gespannen spieren te ontspannen, vermoeidheid te verminderen en het algemene welzijn te verbeteren. Een geweldige keuze voor wie na een drukke dag wil bijkomen en tijd voor zichzelf wil nemen.",
+  "facialMassageTitle": "Gezichtsmassage",
+  "facialMassageDescription": "Een zachte gezichtsmassage helpt de spieren te ontspannen, spanning te verlichten en de bloedcirculatie te verbeteren. Een prettige procedure voor zelfzorg, ontspanning en een frisse blik.",
   "relaxationMassageTitle": "Ontspanningsmassage",
-  "relaxationMassageDescription": "Onze Ontspanningsmassage richt zich op diepe ontspanning, helpt stress los te laten en bevordert mentale helderheid. De perfecte keuze om tot rust te komen na een drukke dag.",
+  "relaxationMassageDescription": "Zachte massagetechnieken helpen om te ontspannen, de dagelijkse beslommeringen los te laten en de innerlijke balans te herstellen. Een ideale manier om jezelf rust en vrede te gunnen.",
   "footMassageTitle": "Voetmassage",
-  "footMassageDescription": "Een therapeutische voetmassage die is ontworpen om spanning te verlichten en de circulatie te verbeteren. Perfect voor wie de hele dag op hun voeten staat of gewoon op zoek is naar een ontspannende ontsnapping.",
-  "antiCelluliteMassageTitle": "Anti-cellulite massage",
-  "antiCelluliteMassageDescription": "Een gerichte massage die de huidstructuur verbetert, de bloedsomloop stimuleert en de zichtbaarheid van cellulite vermindert. Ideaal voor lichaamscontouring en het verbeteren van de huidstevigheid.",
-  "lymphaticDrainageMassageTitle": "Lymfedrainage massage",
-  "lymphaticDrainageMassageDescription": "Een zachte massagetechniek die het lymfestelsel ondersteunt, zwellingen vermindert, het lichaam helpt ontgiften en het algehele welzijn verbetert. Perfect voor wie lichtheid en balans zoekt.",
+  "footMassageDescription": "Voetmassage verlicht vermoeidheid en spanning na lang staan ​​of lopen. Dit is een aangename procedure die een gevoel van lichtheid en comfort geeft.",
+  "antiCelluliteMassageTitle": "Anti-cellulitis massage",
+  "antiCelluliteMassageDescription": "Een speciale massagetechniek gericht op het verbeteren van het uiterlijk en de elasticiteit van de huid, het stimuleren van de bloedcirculatie en het behandelen van probleemgebieden. De procedure wordt geselecteerd rekening houdend met individuele behoeften.",
+  "lymphaticDrainageMassageTitle": "Lymfedrainagemassage",
+  "lymphaticDrainageMassageDescription": "Een delicate massagetechniek gericht op het ondersteunen van de lymfestroom en het verminderen van het gevoel van wallen en zwaarte. Helpt om lichtheid en comfort in het lichaam te voelen.",
   "therapeuticMassageTitle": "Therapeutische massage",
-  "therapeuticMassageDescription": "Een therapeutische massage gericht op het verlichten van spierpijn, spanning en lichamelijk ongemak. Afgestemd op individuele behoeften en ondersteunend bij herstel en mobiliteit.",
-  "pricelistTitle": "Prijslijst",
-  "classicMassagePrice": "30 EUR voor 30 min, 55 EUR voor 60 min",
-  "facialMassagePrice": "30 EUR voor 30 min, 60 EUR voor 60 min",
-  "relaxationMassagePrice": "30 EUR voor 30 min, 55 EUR voor 60 min",
-  "footMassagePrice": "25 EUR voor 30 min, 45 EUR voor 60 min",
-  "antiCelluliteMassagePrice": "35 EUR voor 30 min, 65 EUR voor 60 min",
-  "lymphaticDrainageMassagePrice": "40 EUR voor 30 min, 70 EUR voor 60 min",
-  "therapeuticMassagePrice": "45 EUR voor 30 min, 75 EUR voor 60 min",
+  "therapeuticMassageDescription": "Massage gericht op het werken bij spierspanning en lichamelijk ongemak. De techniek en intensiteit worden individueel geselecteerd op basis van de behoeften van de cliënt.",
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates is een systeem van oefeningen dat helpt de spieren te versterken, de houding te verbeteren, flexibiliteit en controle over het lichaam te ontwikkelen. Onze groepslessen worden gegeven in kleine groepen van maximaal 10 personen, waardoor de docent aandacht kan besteden aan elke deelnemer. De lessen zijn geschikt voor zowel beginners als voor mensen die al ervaring hebben.",
+  "yogaTitle": "Yoga",
+  "yogaDescription": "Yoga combineert beweging, ademhaling en concentratie, waardoor flexibiliteit, evenwicht en een beter gevoel voor het eigen lichaam worden ontwikkeld. De lessen worden gegeven in kleine groepen van maximaal 10 personen in een rustige en vriendelijke sfeer. De praktijk is geschikt voor verschillende trainingsniveaus.",
+  "groupClassesTitle": "Lessen in kleine groepen",
+  "groupClassesDescription": "Wij vormen kleine Pilates- en yogagroepen van maximaal 10 deelnemers. Met dit format kun je meer aandacht aan iedereen besteden, een comfortabele sfeer creëren en deelnemers helpen zich in hun eigen tempo te ontwikkelen.",
+  "pricelistTitle": "Onze prijzen",
+  "pilatesSingleTitle": "Pilates is een eenmalige activiteit",
+  "pilatesTrialTitle": "Pilates is een proefles",
+  "yogaSingleTitle": "Yoga is een eenmalige activiteit",
+  "yogaTrialTitle": "Yoga is een proefles",
+  "pilatesPackagePrice": "€ 55,- voor 4 lessen",
+  "pilatesSinglePrice": "€ 15,- voor één sessie",
+  "pilatesTrialPrice": "Vrij",
+  "yogaPackagePrice": "€ 52 voor 4 lessen",
+  "yogaSinglePrice": "€ 15,- voor één sessie",
+  "yogaTrialPrice": "Vrij",
+  "individualPilatesTitle": "Individuele Pilatesles",
+  "individualPilatesPrice": "€ 80,- per les",
+  "individualYogaTitle": "Individuele yogales",
+  "individualYogaPrice": "€ 80,- per les",
+  "classicMassagePrice": "€30 voor 30 minuten, €55 voor 60 minuten",
+  "facialMassagePrice": "€30 voor 30 minuten, €60 voor 60 minuten",
+  "relaxationMassagePrice": "€30 voor 30 minuten, €55 voor 60 minuten",
+  "footMassagePrice": "€25 voor 30 minuten, €45 voor 60 minuten",
+  "antiCelluliteMassagePrice": "€35 voor 30 minuten, €65 voor 60 minuten",
+  "lymphaticDrainageMassagePrice": "€ 40 voor 30 minuten, € 70 voor 60 minuten",
+  "therapeuticMassagePrice": "€45 voor 30 minuten, €75 voor 60 minuten",
   "nameLabel": "Naam",
-  "namePlaceholder": "Uw naam",
+  "namePlaceholder": "jouw naam",
   "emailLabel": "E-mail",
-  "emailPlaceholder": "Uw emailadres",
+  "emailPlaceholder": "Uw e-mailadres",
   "phoneLabel": "Telefoon",
   "phonePlaceholder": "06.......",
   "preferredDateLabel": "Voorkeursdatum",
-  "timeSlotLabel": "Tijdslot",
-  "submitButtonText": "Verzenden",
-  "customerFeedback": "Feedback van klanten",
-  "leaveAFeedback": "Laat een Beoordeling Achter",
-  "contactUs": "Neem contact met ons op",
+  "timeSlotLabel": "Voorkeurstijd",
+  "submitButtonText": "Versturen",
+  "customerFeedback": "Klantrecensies",
+  "leaveAFeedback": "Laat een recensie achter",
+  "contactUs": "Contacten",
   "addressLabel": "Adres",
   "googleMapsLabel": "Vind ons op Google Maps",
-  "viewLocation": "Bekijk Locatie",
-  "languageSelectorTitle": "Selecteer een taal",
-  "currentLanguage": "Nederlands",
+  "viewLocation": "Bekijk locatie",
+  "languageSelectorTitle": "Kies een taal",
+  "currentLanguage": "Oekraïens",
   "titleEnglish": "Engels",
   "titleDutch": "Nederlands",
   "titleUkrainian": "Oekraïens",
   "titleRussian": "Russisch",
   "titlePolish": "Pools",
-  "aboutUsId": "over-ons",
+  "aboutUsId": "over ons",
   "aboutUs": "Over ons",
   "servicesId": "diensten",
   "services": "Diensten",
   "pricelistId": "prijslijst",
-  "pricelist": "Prijslijst",
-  "reviewsId": "recensies",
+  "pricelist": "Prijzen",
+  "reviewsId": "beoordelingen",
   "reviews": "Recensies",
-  "contactId": "contact",
-  "contact": "Contact",
-  "bookNowId": "boek-nu",
-  "bookNow": "Boek Nu",
+  "contactId": "contacten",
+  "contact": "Contacten",
+  "bookNowId": "reserveren",
+  "bookNow": "Schrijf je in",
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
   "address": "Hellingen 21, 3311 GZ Dordrecht",
   "blog": {
-    "blog": "Blog",
-    "title": "Blog van Relaxdam Wellness Club",
-    "subtitle": "Jouw gids naar de wereld van massage en welzijn",
-    "intro": "Welkom op onze blogpagina! Hier vind je nuttige zelfzorgtips, informatie over verschillende soorten massages en ontspanningsgeheimen voor het moderne levenstempo.",
+    "blog": "Bloggen",
+    "title": "Relaxdam Body & Mind Studio-blog",
+    "subtitle": "Handige tips over massage, pilates, yoga en zelfzorg",
+    "intro": "Welkom op de Relaxdam Body & Mind Studio-blog! Hier delen we nuttige informatie over massage, pilates, yoga en gezonde gewoontes. Leer meer over de mogelijkheden van lichaamsverzorging, bewust bewegen en herstel.",
     "articles": [
       {
-        "title": "Pilates: het geheim van een sterk lichaam, een goede houding en balans",
+        "title": "Pilates: het geheim van een sterk lichaam, een goede houding en harmonie",
         "content": [
-          "Pilates is meer dan alleen lichaamsbeweging. Het is een trainingsmethode die helpt spieren te versterken, de houding te verbeteren, flexibiliteit te ontwikkelen en je lichaam beter te leren voelen. Door gecontroleerde bewegingen te combineren met de juiste ademhaling en concentratie is pilates geschikt voor verschillende fitnessniveaus."
+          "Pilates is meer dan alleen sporten. Het is een trainingssysteem dat helpt de spieren te versterken, de houding te verbeteren, de flexibiliteit te ontwikkelen en je eigen lichaam beter te leren voelen. Door de combinatie van gecontroleerde bewegingen, goede ademhaling en concentratie is Pilates geschikt voor mensen met verschillende niveaus van fysieke fitheid."
         ],
         "sections": [
           {
-            "heading": "Waarom pilates proberen?",
+            "heading": "Waarom zou je Pilates proberen?",
             "points": [
-              "Sterkere spieren: oefeningen helpen de buik-, rug- en alle andere spieren te versterken.",
-              "Betere houding: regelmatig trainen ondersteunt een goede houding en lichaamscontrole.",
-              "Flexibiliteit en mobiliteit: vloeiende bewegingen helpen de beweeglijkheid van gewrichten en spieren te verbeteren.",
-              "Controle en balans: pilates ontwikkelt coördinatie, evenwicht en bewust bewegen.",
-              "Minder spanning: aandacht voor ademhaling en beweging helpt dagelijkse stress los te laten."
+              "Sterke spieren: Oefening helpt de spieren van de buik, rug en het hele lichaam te versterken.",
+              "Betere houding: Regelmatige lichaamsbeweging helpt bij het ontwikkelen van een goede houding en lichaamscontrole.",
+              "Flexibiliteit en mobiliteit: Soepele bewegingen helpen de gewrichtsmobiliteit en spierflexibiliteit te verbeteren.",
+              "Controle en balans: Pilates ontwikkelt coördinatie, evenwicht en bewegingsbewustzijn.",
+              "Ontstressen: Focussen op ademhaling en beweging helpt om af te leiden van de dagelijkse stress."
             ]
           },
           {
-            "heading": "Voor wie is pilates geschikt?",
+            "heading": "Voor wie is Pilates bedoeld?",
             "points": [
-              "Iedereen die spieren wil versterken en de conditie wil verbeteren.",
-              "Mensen die veel tijd zittend doorbrengen.",
-              "Beginners die op een prettige manier willen beginnen met bewegen.",
-              "Iedereen die lichaamsbeweging wil combineren met zelfzorg."
+              "Voor wie zijn spieren wil versterken en zijn fysieke conditie wil verbeteren.",
+              "Voor mensen die veel zitten.",
+              "Voor beginners die op een comfortabele manier willen beginnen met trainen.",
+              "Voor degenen die fysieke activiteit willen combineren met zelfzorg."
             ]
           },
           {
             "heading": "Waarom kiezen we voor kleine groepen?",
             "points": [
-              "Maximaal 10 deelnemers per groep.",
-              "Meer persoonlijke aandacht van de docent.",
-              "Een comfortabele en vriendelijke sfeer.",
-              "De mogelijkheid om in je eigen tempo te oefenen."
+              "Maximaal 10 deelnemers in de groep.",
+              "Meer aandacht van de docent.",
+              "Comfortabele en vriendelijke sfeer.",
+              "Mogelijkheid om oefeningen in uw eigen tempo uit te voeren."
             ]
           }
         ],
-        "closing": "Ontdek pilates samen met Relaxdam Wellness Club! Zet de eerste stap naar een sterker, soepeler en bewuster lichaam."
+        "closing": "Maak kennis met Pilates met Relaxdam Body & Mind Studio! Zet de eerste stap naar een sterker, flexibeler en bewuster lichaam."
       },
       {
-        "title": "Yoga: vind balans tussen lichaam en geest",
+        "title": "Yoga: Vind balans tussen lichaam en geest",
         "content": [
-          "In de drukke wereld van vandaag is het belangrijk om tijd voor jezelf te maken. Yoga is een fijne manier om te vertragen, je innerlijke balans te herstellen en aandacht aan je lichaam te geven. De combinatie van beweging, ademhaling en concentratie brengt lichamelijk en emotioneel welzijn in harmonie."
+          "In de wereld van vandaag, vol haast en dagelijkse beslommeringen, is het belangrijk om tijd voor jezelf te vinden. Yoga is een geweldige manier om te vertragen, het innerlijke evenwicht te herwinnen en aandacht aan je lichaam te besteden. De combinatie van beweging, ademhaling en concentratie helpt om harmonie te creëren tussen de fysieke en emotionele toestand."
         ],
         "sections": [
           {
             "heading": "Wat zijn de voordelen van yoga?",
             "points": [
-              "Flexibiliteit: regelmatig oefenen verbetert geleidelijk de flexibiliteit van je lichaam.",
-              "Innerlijke rust: ademhalingsoefeningen en concentratie helpen ontspannen.",
-              "Betere balans: yogahoudingen ontwikkelen evenwicht en coördinatie.",
-              "Sterkere spieren: veel yogahoudingen helpen de spieren in het hele lichaam versterken.",
-              "Bewustzijn: yoga leert je beter naar je lichaam en je behoeften te luisteren."
+              "Flexibiliteit: Regelmatige beoefening helpt geleidelijk de flexibiliteit van het lichaam te verbeteren.",
+              "Innerlijke rust: ademhalingsoefeningen en concentratie bevorderen de ontspanning.",
+              "Beter evenwicht: Yogahoudingen ontwikkelen evenwicht en coördinatie.",
+              "Versterking van de spieren: Veel asana's helpen de spieren van het hele lichaam te versterken.",
+              "Bewustwording: yoga leert je je lichaam beter te voelen en naar je eigen behoeften te luisteren."
             ]
           },
           {
             "heading": "Is yoga geschikt voor beginners?",
             "points": [
-              "Jazeker! Je hebt geen eerdere ervaring nodig om te beginnen.",
-              "Oefeningen kunnen worden aangepast aan ieders mogelijkheden.",
-              "Iedereen kan in zijn eigen tempo bewegen.",
-              "Het belangrijkste is dat je tijd wilt maken voor jezelf en je welzijn."
+              "Ja! Er is geen eerdere ervaring vereist om aan de slag te gaan.",
+              "Oefeningen kunnen worden aangepast aan de individuele mogelijkheden.",
+              "Elke deelnemer kan in zijn eigen tempo bewegen.",
+              "Het belangrijkste is de wens om tijd aan uzelf en uw welzijn te besteden."
             ]
           },
           {
-            "heading": "Yoga bij Relaxdam Wellness Club",
+            "heading": "Yoga bij Relaxdam Body & Mind Studio",
             "points": [
               "Lessen in kleine groepen van maximaal 10 personen.",
-              "Een gezellige sfeer om comfortabel te oefenen.",
-              "Persoonlijke aandacht van de docent.",
-              "De mogelijkheid om yoga te combineren met massages en andere wellnessbehandelingen."
+              "Gezellige sfeer voor comfortabel oefenen.",
+              "De aandacht van de leraar voor elke deelnemer.",
+              "Mogelijkheid om yoga te combineren met massage en andere lichaamsverzorgingsactiviteiten."
             ]
           }
         ],
-        "closing": "Gun jezelf tijd voor harmonie en herstel. Doe mee aan yogalessen bij Relaxdam Wellness Club en ontdek het plezier van bewust bewegen."
+        "closing": "Gun jezelf de tijd voor harmonie en herstel. Volg een yogales bij Relaxdam Body & Mind Studio en ontdek het plezier van bewust bewegen."
       },
       {
-        "title": "Maartmassage: Een frisse start voor je lichaam",
+        "title": "Maartmassage: een nieuw begin voor je lichaam",
         "content": [
-          "Maart is het perfecte moment om je lichaam en geest te vernieuwen na de lange wintermaanden. Terwijl de natuur ontwaakt, kan massage helpen om je lichaam in balans te brengen, de bloedsomloop te verbeteren en je voor te bereiden op een actieve lente."
+          "Maart is een mooie gelegenheid om na de wintermaanden meer aandacht aan jezelf te besteden. Massage helpt gespannen spieren te ontspannen, het gevoel van vermoeidheid te verminderen en het lichaam een ​​aangenaam gevoel van lichtheid te geven."
         ],
         "sections": [
           {
-            "heading": "Waarom massage in maart zo goed is",
+            "heading": "Waarom moet je in het voorjaar aandacht besteden aan massage?",
             "points": [
-              "Helpt het lichaam soepel over te gaan van winter naar lente met meer energie en betere circulatie.",
-              "Vermindert spierverstijving door koud weer en minder beweging in de winter.",
-              "Ondersteunt de natuurlijke detox- en vernieuwingsprocessen van het lichaam."
+              "Helpt de spieren te ontspannen na een periode van minder fysieke activiteit.",
+              "Vermindert het gevoel van stijfheid en spanning in het lichaam.",
+              "Creëert een gelegenheid om uit te rusten en tijd te besteden aan uw eigen welzijn."
             ]
           },
           {
-            "heading": "Belangrijkste voordelen van een lentemassage",
+            "heading": "De belangrijkste voordelen van massage",
             "points": [
-              "Meer energie: Massage stimuleert de bloedsomloop en geeft een gevoel van vitaliteit.",
-              "Minder spanning en vermoeidheid: Ontspannende technieken helpen opgebouwde stress los te laten.",
-              "Betere flexibiliteit: Spieren worden soepeler en klaar voor meer activiteit."
-            ]
-          },
-          {
-            "heading": "Voor wie is een maartmassage aanbevolen?",
-            "points": [
-              "Mensen die zich moe of energieloos voelen na de winter.",
-              "Personen met stijve spieren of lichamelijke spanning.",
-              "Iedereen die het voorjaar fris en in balans wil beginnen."
-            ]
-          }
-        ],
-        "closing": "Verwelkom het nieuwe seizoen met zorg — boek een massage in maart en voel je energieker, ontspannen en lichter."
-      },
-      {
-        "title": "Lymfedrainage massage: waarom je lichaam dit nodig heeft",
-        "content": [
-          "Lymfedrainage massage is een zachte maar effectieve techniek die het natuurlijke ontgiftingsproces van het lichaam ondersteunt. Ideaal bij zwellingen, vermoeidheid en een zwaar gevoel."
-        ],
-        "sections": [
-          {
-            "heading": "Wat is een lymfedrainage massage?",
-            "points": [
-              "Een zachte, ritmische techniek die het lymfestelsel stimuleert.",
-              "Helpt bij het afvoeren van afvalstoffen en overtollig vocht.",
-              "Wordt uitgevoerd met lichte druk en rustige bewegingen."
-            ]
-          },
-          {
-            "heading": "Belangrijkste voordelen",
-            "points": [
-              "Vermindering van zwellingen en vochtophoping.",
-              "Ondersteuning van het immuunsysteem.",
-              "Verbeterde circulatie van lymfe en bloed.",
-              "Een gevoel van lichtheid en diepe ontspanning."
-            ]
-          },
-          {
-            "heading": "Voor wie is deze massage geschikt?",
-            "points": [
-              "Mensen met een zittende levensstijl.",
-              "Bij vermoeide of gezwollen benen.",
-              "Voor iedereen die balans en welzijn zoekt."
-            ]
-          }
-        ],
-        "closing": "Geef je lichaam de zorg die het verdient — boek vandaag nog een lymfedrainage massage."
-      },
-      {
-        "title": "Voordelen van ontspanningsmassage",
-        "content": [
-          "In de huidige wereld worden we vaak blootgesteld aan stress en vermoeidheid. Ontspanningsmassage is een uitstekende manier om spanningen te verlichten en harmonie in jezelf te vinden."
-        ],
-        "sections": [
-          {
-            "heading": "Wat zijn de voordelen van ontspanningsmassage?",
-            "points": [
-              "Stressvermindering: Zachte bewegingen en een ontspannende atmosfeer helpen stresshormonen zoals cortisol te verlagen.",
-              "Verbeterde slaapkwaliteit: Massage bevordert diepe ontspanning, waardoor de slaap rustiger en herstellender wordt.",
-              "Versterkt immuunsysteem: Regelmatige massage kan de weerstand van het lichaam tegen ziektes verbeteren door de bloedcirculatie te verbeteren.",
-              "Pijnverlichting: Het is een effectieve manier om spierspanning te verminderen en pijn in de rug of benen te verlichten."
-            ]
-          },
-          {
-            "heading": "Wanneer moet je een ontspanningsmassage overwegen?",
-            "points": [
-              "Als je gestrest bent en overmatig vermoeid.",
-              "Als je intensieve fysieke activiteit hebt ondergaan.",
-              "Voor preventie en gewoon voor plezier!"
-            ]
-          }
-        ],
-        "closing": "Boek vandaag nog een ontspanningsmassagesessie en voel het verschil!"
-      },
-      {
-        "title": "Vijf redenen waarom massage geen luxe maar een noodzaak is",
-        "content": [
-          "Het moderne leven heeft zijn eigen regels: constante haast, stress, werken achter de computer en een gebrek aan rust. In zulke omstandigheden wordt zorgen voor je gezondheid belangrijker dan ooit. Een manier om lichaam en geest in balans te houden, is door middel van massage."
-        ],
-        "sections": [
-          {
-            "heading": "Waarom is massage belangrijk?",
-            "points": [
-              "Vermindering van stress en verbetering van de stemming: Massage helpt je te ontspannen, verlaagt cortisolniveaus en verhoogt de productie van endorfines.",
-              "Verlichting van pijn en spanning: Effectief bij rug-, nek- of gewrichtspijn en helpt ook de spieren te herstellen na inspanning.",
-              "Verbeterde lichaamsfuncties: Stimuleert de bloedcirculatie, lymfedrainage en metabolische processen, wat een positief effect heeft op de algehele gezondheid.",
-              "Energieboost en verhoogde productiviteit: Verbeterde doorbloeding zorgt voor vitaliteit en verhoogt de algehele tonus van het lichaam.",
-              "Tijd voor jezelf: Een kans om te rusten, te ontspannen en je interne bronnen aan te vullen."
+              "Ontspanning: massage helpt de spierspanning te verminderen.",
+              "Rust: een prettige procedure helpt bij het herstel na een drukke dag.",
+              "Comfort: de verzorging van het lichaam bevordert een gevoel van lichtheid en ontspanning."
             ]
           },
           {
             "heading": "Voor wie is massage geschikt?",
             "points": [
-              "Voor degenen die vaak stress of vermoeidheid ervaren.",
-              "Mensen die veel tijd achter de computer doorbrengen of in dezelfde houding zitten.",
-              "Iedereen die om hun gezondheid geeft en zich beter wil voelen."
+              "Voor mensen die zich moe voelen na de winter.",
+              "Degenen die spanning of stijfheid in de spieren hebben.",
+              "Voor iedereen die tijd wil nemen voor zichzelf en zijn welzijn."
             ]
           }
         ],
-        "closing": "Stel zelfzorg niet uit! Boek vandaag nog een massagesessie en voel het verschil."
+        "closing": "Ga het nieuwe seizoen tegemoet met zelfzorg - boek een massage bij Relaxdam Body & Mind Studio."
+      },
+      {
+        "title": "Lymfedrainagemassage: zorg voor lichtheid in het lichaam",
+        "content": [
+          "Lymfedrainagemassage is een delicate techniek die erop gericht is de lymfestroom te ondersteunen en het gevoel van wallen en zwaarte te verminderen. De procedure helpt om te ontspannen en u comfortabeler te voelen in uw eigen lichaam."
+        ],
+        "sections": [
+          {
+            "heading": "Wat is lymfedrainagemassage?",
+            "points": [
+              "Fijne en ritmische massagetechniek.",
+              "Gericht op het ondersteunen van de natuurlijke beweging van lymfe.",
+              "Het wordt uitgevoerd met zachte bewegingen, waarbij rekening wordt gehouden met de individuele behoeften."
+            ]
+          },
+          {
+            "heading": "Kenmerken van de procedure",
+            "points": [
+              "Helpt het gevoel van wallen te verminderen.",
+              "Bevordert een gevoel van lichtheid in het lichaam.",
+              "Helpt te ontspannen en tijd voor jezelf te nemen."
+            ]
+          },
+          {
+            "heading": "Voor wie is het geschikt?",
+            "points": [
+              "Voor degenen die zwaar gevoel in hun benen hebben.",
+              "Mensen die een sedentaire levensstijl leiden.",
+              "Voor wie aandacht wil besteden aan zijn welzijn."
+            ]
+          }
+        ],
+        "closing": "Geef uw lichaam verzorging en comfort. Meld u aan voor een lymfedrainagemassage bij Relaxdam Body & Mind Studio."
+      },
+      {
+        "title": "Voordelen van ontspanningsmassage",
+        "content": [
+          "In de wereld van vandaag worden we vaak geconfronteerd met stress, haast en vermoeidheid. Ontspanningsmassage is een gelegenheid om even stil te staan, te ontspannen en de tijd te nemen voor uw eigen herstel."
+        ],
+        "sections": [
+          {
+            "heading": "Wat zijn de voordelen van een ontspanningsmassage?",
+            "points": [
+              "Verminder spanning: zachte massagebewegingen helpen de spieren te ontspannen.",
+              "Rust: de procedure schept voorwaarden voor diepe ontspanning.",
+              "Comfort: massage helpt om af te leiden van de dagelijkse beslommeringen.",
+              "Tijd voor jezelf: dit is een kans om weer op krachten te komen en je eigen welzijn te verbeteren."
+            ]
+          },
+          {
+            "heading": "Wanneer kies je voor een ontspanningsmassage?",
+            "points": [
+              "Als u zich gestrest of moe voelt.",
+              "Na een drukke werkdag.",
+              "Na lichamelijke activiteit, wanneer u wilt ontspannen.",
+              "Net wanneer je tijd voor jezelf wilt nemen."
+            ]
+          }
+        ],
+        "closing": "Schrijf je in voor een ontspanningsmassage bij Relaxdam Body & Mind Studio en gun jezelf de tijd om te ontspannen."
+      },
+      {
+        "title": "Vijf redenen waarom massage een belangrijk onderdeel is van zelfzorg",
+        "content": [
+          "Het moderne levensritme gaat vaak gepaard met haast, stress, computerwerk en gebrek aan rust. In dergelijke omstandigheden is het belangrijk om tijd te vinden om te herstellen en voor uw eigen welzijn te zorgen. Massage kan een prettig onderdeel van deze verzorging zijn."
+        ],
+        "sections": [
+          {
+            "heading": "Waarom zou je aandacht besteden aan massage?",
+            "points": [
+              "Ontspanning: Massage helpt de spierspanning te verminderen en u een rustig gevoel te geven.",
+              "Comfort: Massagetechnieken kunnen het gevoel van stijfheid verlichten nadat u lange tijd in dezelfde houding bent geweest.",
+              "Herstel: de procedure helpt ontspannen na lichamelijke inspanning.",
+              "Tijd voor jezelf: massage geeft de mogelijkheid om even tot rust te komen in het drukke ritme van het leven.",
+              "Zorg voor je lichaam: regelmatige aandacht voor je eigen welzijn helpt je beter te voelen wat je behoeften zijn."
+            ]
+          },
+          {
+            "heading": "Wie kan masseren?",
+            "points": [
+              "Degenen die zich vaak gestrest of moe voelen.",
+              "Voor mensen die veel tijd achter de computer of in één houding doorbrengen.",
+              "Voor wie sport en zijn spieren wil ontspannen.",
+              "Voor iedereen die rust en zelfzorg op prijs stelt."
+            ]
+          }
+        ],
+        "closing": "Stel het verzorgen van jezelf niet uit! Schrijf je in voor een massage bij Relaxdam Body & Mind Studio en vind tijd voor je eigen comfort."
       }
     ],
-    "closing_note": "Blijf op de hoogte van updates en deel artikelen met je vrienden! Jouw gezondheid en comfort zijn onze prioriteit."
-  },
-  "pilatesTitle": "Pilates",
-  "pilatesDescription": "Pilates is een effectieve manier om je spieren te versterken, je houding te verbeteren, je flexibiliteit te ontwikkelen en meer controle over je lichaam te krijgen. Onze groepslessen bestaan uit maximaal 10 deelnemers, zodat de docent iedereen persoonlijke aandacht kan geven. Geschikt voor beginners en ervaren deelnemers.",
-  "yogaTitle": "Yoga",
-  "yogaDescription": "Ontdek de harmonie tussen lichaam en geest met yoga. Ademhalingsoefeningen, vloeiende bewegingen en houdingen helpen je flexibiliteit te ontwikkelen, je balans te verbeteren en innerlijke rust te vinden. De lessen vinden plaats in kleine groepen van maximaal 10 personen, in een rustige en vriendelijke sfeer. Geschikt voor verschillende niveaus.",
-  "groupClassesTitle": "Lessen in kleine groepen",
-  "groupClassesDescription": "We zijn momenteel groepen aan het samenstellen voor pilates en yoga, met maximaal 10 deelnemers. Persoonlijke aandacht staat centraal: kleine groepen bieden meer begeleiding van de docent, een prettige sfeer en ruimte om je in je eigen tempo te ontwikkelen."
+    "closing_note": "Volg de blog en deel nuttige artikelen met je vrienden. Relaxdam Body & Mind Studio is een ruimte voor lichaamsverzorging, beweging en welzijn."
+  }
 }

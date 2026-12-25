@@ -1,282 +1,297 @@
 {
-  "lang": "en",
+  "lang": "UK",
+  "logo": "Relaxdam Body & Mind Studio",
   "navigation": "Navigation",
-  "logo": "Relaxdam Wellness Club",
-  "title": "Relaxdam Wellness Club – space for health and harmony",
-  "description": "Relaxdam Wellness Club in Dordrecht is a welcoming space for caring for your body and wellbeing. Enjoy massage, Pilates, yoga and relaxation in a warm atmosphere. Discover your path to balance with us!",
-  "headerImgAlt": "Hands giving a relaxing back massage in a warm atmosphere with soft glowing lights in the background.",
-  "parallaxImgAlt": "Relaxing massage",
-  "header": "Relaxdam – your space for wellbeing, movement and relaxation",
-  "info1": "Relaxdam Wellness Club is a place where self-care becomes a pleasant part of everyday life. We have created a welcoming space where you can recharge, relax and give your body the attention it deserves. Our services combine professional massage with Pilates and yoga classes.",
-  "info2": "We believe true wellbeing begins with balance between body and mind. That is why we offer both individual treatments and small group classes where everyone can feel comfortable and receive personal guidance from the instructor.",
-  "info3": "We invite you to Relaxdam Wellness Club – where movement meets relaxation and self-care becomes a way of life.",
-  "servicesTitle": "Our services and classes",
-  "classicMassageTitle": "Classic Massage",
-  "classicMassageDescription": "Experience a traditional massage designed to relieve muscle tension, improve circulation, and promote overall relaxation. Ideal for those seeking relief from everyday stress.",
-  "facialMassageTitle": "Facial Massage",
-  "facialMassageDescription": "A soothing facial massage that helps reduce tension, promote blood circulation, and rejuvenate the skin. Perfect for those looking to relax and refresh their face and mind.",
-  "relaxationMassageTitle": "Relaxation Massage",
-  "relaxationMassageDescription": "Our Relaxation Massage focuses on deep relaxation, helping to release stress and promote mental clarity. A perfect choice to unwind after a busy day.",
-  "footMassageTitle": "Foot Massage",
-  "footMassageDescription": "A therapeutic foot massage designed to relieve tension and improve circulation. Perfect for those on their feet all day or anyone looking for a relaxing escape.",
-  "antiCelluliteMassageTitle": "Anti-Cellulite Massage",
-  "antiCelluliteMassageDescription": "A targeted massage designed to improve skin texture, stimulate circulation, and reduce the appearance of cellulite. Ideal for body contouring and boosting skin firmness.",
-  "lymphaticDrainageMassageTitle": "Lymphatic Drainage Massage",
-  "lymphaticDrainageMassageDescription": "A gentle massage technique that supports the lymphatic system, helps reduce swelling, detoxify the body, and improve overall well-being. Perfect for those seeking lightness and balance.",
-  "therapeuticMassageTitle": "Therapeutic Massage",
-  "therapeuticMassageDescription": "A therapeutic massage focused on relieving muscle pain, tension, and physical discomfort. Tailored to individual needs, it helps improve mobility and support recovery.",
-  "classicMassagePrice": "30 EUR for 30 min, 55 EUR for 60 min",
-  "facialMassagePrice": "30 EUR for 30 min, 60 EUR for 60 min",
-  "relaxationMassagePrice": "30 EUR for 30 min, 55 EUR for 60 min",
-  "footMassagePrice": "25 EUR for 30 min, 45 EUR for 60 min",
-  "antiCelluliteMassagePrice": "35 EUR for 30 min, 65 EUR for 60 min",
-  "lymphaticDrainageMassagePrice": "40 EUR for 30 min, 70 EUR for 60 min",
-  "therapeuticMassagePrice": "45 EUR for 30 min, 75 EUR for 60 min",
+  "title": "Relaxdam Body & Mind Studio",
+  "description": "Relaxdam Body & Mind Studio in Dordrecht is a space for professional massage, Pilates and yoga. We combine body care, mindful movement and recovery to help you feel better every day.",
+  "headerImgAlt": "Relaxing back massage in a cozy atmosphere.",
+  "parallaxImgAlt": "Professional massage for relaxation and recovery.",
+  "header": "A space of body care, movement and inner balance",
+  "info1": "Relaxdam Body & Mind Studio is a space created to take care of your body and well-being. We offer professional massage, pilates and yoga classes, helping to restore strength, relieve tension and maintain an active and healthy lifestyle.",
+  "info2": "We believe that good health begins with a balance between physical activity and rest. That is why we combine an individual approach to each client, professional massage and classes in small groups, where everyone can feel comfortable and receive proper attention.",
+  "info3": "We invite you to Relaxdam Body & Mind Studio — a place where professional massage is combined with conscious movement, and self-care becomes a pleasant part of life.",
+  "servicesTitle": "Our services",
+  "classicMassageTitle": "Classic massage",
+  "classicMassageDescription": "Classic massage helps to relax tense muscles, reduce fatigue and improve general well-being. A great choice for those who want to recover after a busy day and take time for themselves.",
+  "facialMassageTitle": "Facial massage",
+  "facialMassageDescription": "A gentle facial massage helps to relax muscles, relieve tension and improve blood circulation. A pleasant procedure for self-care, relaxation and a fresh look.",
+  "relaxationMassageTitle": "Relaxation massage",
+  "relaxationMassageDescription": "Soft massage techniques help to relax, let go of everyday worries and restore inner balance. An ideal way to give yourself peace and rest.",
+  "footMassageTitle": "Foot massage",
+  "footMassageDescription": "Foot massage helps relieve fatigue and tension after long standing or walking. This is a pleasant procedure that gives a feeling of lightness and comfort.",
+  "antiCelluliteMassageTitle": "Anti-cellulite massage",
+  "antiCelluliteMassageDescription": "A special massage technique aimed at improving the appearance and elasticity of the skin, stimulating blood circulation and treating problem areas. The procedure is selected taking into account individual needs.",
+  "lymphaticDrainageMassageTitle": "Lymphatic drainage massage",
+  "lymphaticDrainageMassageDescription": "A delicate massage technique aimed at supporting lymph flow and reducing the feeling of puffiness and heaviness. Helps to feel lightness and comfort in the body.",
+  "therapeuticMassageTitle": "Therapeutic massage",
+  "therapeuticMassageDescription": "Massage aimed at working with muscle tension and physical discomfort. The technique and intensity are selected individually according to the client's needs.",
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates is a system of exercises that helps strengthen muscles, improve posture, develop flexibility and control over the body. Our group classes are held in small groups of up to 10 people, which allows the teacher to pay attention to each participant. Classes are suitable for both beginners and those who already have experience.",
+  "yogaTitle": "Yoga",
+  "yogaDescription": "Yoga combines movement, breathing and concentration, helping to develop flexibility, balance and a better sense of one's own body. Classes are held in small groups of up to 10 people in a calm and friendly atmosphere. Practice is suitable for different levels of training.",
+  "groupClassesTitle": "Lessons in small groups",
+  "groupClassesDescription": "We form small Pilates and yoga groups of up to 10 participants. This format allows you to pay more attention to everyone, create a comfortable atmosphere and help participants develop at their own pace.",
+  "pricelistTitle": "Our prices",
+  "pilatesSingleTitle": "Pilates is a one-time activity",
+  "pilatesTrialTitle": "Pilates is a trial class",
+  "yogaSingleTitle": "Yoga is a one-time activity",
+  "yogaTrialTitle": "Yoga is a trial class",
+  "pilatesPackagePrice": "€55 for 4 classes",
+  "pilatesSinglePrice": "€15 for one session",
+  "pilatesTrialPrice": "Free",
+  "yogaPackagePrice": "€52 for 4 classes",
+  "yogaSinglePrice": "€15 for one session",
+  "yogaTrialPrice": "Free",
+  "individualPilatesTitle": "Individual Pilates class",
+  "individualPilatesPrice": "€80 per lesson",
+  "individualYogaTitle": "Individual yoga class",
+  "individualYogaPrice": "€80 per lesson",
+  "classicMassagePrice": "€30 for 30 minutes, €55 for 60 minutes",
+  "facialMassagePrice": "€30 for 30 minutes, €60 for 60 minutes",
+  "relaxationMassagePrice": "€30 for 30 minutes, €55 for 60 minutes",
+  "footMassagePrice": "€25 for 30 minutes, €45 for 60 minutes",
+  "antiCelluliteMassagePrice": "€35 for 30 minutes, €65 for 60 minutes",
+  "lymphaticDrainageMassagePrice": "€40 for 30 minutes, €70 for 60 minutes",
+  "therapeuticMassagePrice": "€45 for 30 minutes, €75 for 60 minutes",
   "nameLabel": "Name",
-  "namePlaceholder": "Your name",
-  "emailLabel": "Email",
+  "namePlaceholder": "your name",
+  "emailLabel": "E-mail",
   "emailPlaceholder": "Your email address",
   "phoneLabel": "Phone",
   "phonePlaceholder": "06.......",
-  "preferredDateLabel": "Preferred Date",
-  "timeSlotLabel": "Time slot",
-  "submitButtonText": "Submit",
-  "customerFeedback": "Customer Feedback",
-  "leaveAFeedback": "Leave a feedback",
-  "contactUs": "Contact Us",
+  "preferredDateLabel": "Preferred date",
+  "timeSlotLabel": "Preferred time",
+  "submitButtonText": "Send",
+  "customerFeedback": "Customer reviews",
+  "leaveAFeedback": "Leave a review",
+  "contactUs": "Contacts",
   "addressLabel": "Address",
   "googleMapsLabel": "Find us on Google Maps",
-  "viewLocation": "View Location",
-  "languageSelectorTitle": "Select a language",
-  "currentLanguage": "English",
+  "viewLocation": "View location",
+  "languageSelectorTitle": "Choose a language",
+  "currentLanguage": "Ukrainian",
   "titleEnglish": "English",
   "titleDutch": "Dutch",
   "titleUkrainian": "Ukrainian",
   "titleRussian": "Russian",
   "titlePolish": "Polish",
-  "aboutUsId": "about-us",
-  "aboutUs": "About Us",
+  "aboutUsId": "about us",
+  "aboutUs": "About us",
   "servicesId": "services",
   "services": "Services",
-  "pricelistId": "pricelist",
-  "pricelist": "Pricelist",
+  "pricelistId": "price list",
+  "pricelist": "Prices",
   "reviewsId": "reviews",
   "reviews": "Reviews",
-  "contactId": "contact",
-  "contact": "Contact",
-  "bookNowId": "book-now",
-  "bookNow": "Book Now",
+  "contactId": "contacts",
+  "contact": "Contacts",
+  "bookNowId": "reserve",
+  "bookNow": "Sign up",
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
-  "address": "Dordrecht",
+  "address": "Hellingen 21, 3311 GZ Dordrecht",
   "blog": {
     "blog": "Blog",
-    "title": "Relaxdam Wellness Club Blog",
-    "subtitle": "Your guide to the world of massage and wellness",
-    "intro": "Welcome to our blog page! Here you will find helpful self-care tips, information about various types of massage, and relaxation secrets for the modern pace of life.",
+    "title": "Relaxdam Body & Mind Studio blog",
+    "subtitle": "Helpful tips on massage, pilates, yoga and self-care",
+    "intro": "Welcome to the Relaxdam Body & Mind Studio blog! Here we share useful information about massage, pilates, yoga and healthy habits. Learn more about the possibilities of body care, mindful movement and recovery.",
     "articles": [
       {
-        "title": "Pilates: the secret to a stronger body, better posture and balance",
+        "title": "Pilates: the secret of a strong body, good posture and harmony",
         "content": [
-          "Pilates is more than just exercise. It is a training method that helps strengthen muscles, improve posture, develop flexibility and build a better connection with your body. Combining controlled movements, proper breathing and concentration, Pilates is suitable for people with different fitness levels."
+          "Pilates is more than just exercise. It is a training system that helps strengthen muscles, improve posture, develop flexibility and learn to feel your own body better. Due to the combination of controlled movements, proper breathing and concentration, Pilates is suitable for people with different levels of physical fitness."
         ],
         "sections": [
           {
-            "heading": "Why try Pilates?",
+            "heading": "Why should you try Pilates?",
             "points": [
-              "Stronger muscles: exercises help strengthen the abdominal, back and whole-body muscles.",
-              "Better posture: regular practice supports healthy posture and body control.",
-              "Flexibility and mobility: flowing movements help improve joint mobility and muscle flexibility.",
-              "Control and balance: Pilates develops coordination, balance and mindful movement.",
-              "Less tension: focusing on breathing and movement helps you switch off from everyday stress."
+              "Strong muscles: Exercise helps strengthen the muscles of the abdomen, back and whole body.",
+              "Better posture: Regular exercise helps develop good posture and body control.",
+              "Flexibility and Mobility: Smooth movements help improve joint mobility and muscle flexibility.",
+              "Control and balance: Pilates develops coordination, balance and awareness of movements.",
+              "De-stressing: Focusing on breathing and movement helps to distract from everyday stress."
             ]
           },
           {
             "heading": "Who is Pilates for?",
             "points": [
-              "Anyone who wants to strengthen their muscles and improve fitness.",
-              "People who spend a lot of time sitting.",
-              "Beginners looking for a comfortable way to start exercising.",
-              "Anyone who wants to combine physical activity with self-care."
+              "For those who want to strengthen their muscles and improve their physical condition.",
+              "For people who spend a lot of time sitting.",
+              "For beginners looking for a comfortable way to start training.",
+              "For those who want to combine physical activity with self-care."
             ]
           },
           {
-            "heading": "Why do we keep our groups small?",
+            "heading": "Why do we choose small groups?",
             "points": [
-              "Up to 10 participants per group.",
-              "More individual attention from the instructor.",
-              "A comfortable and friendly atmosphere.",
-              "The opportunity to practise at your own pace."
+              "Up to 10 participants in the group.",
+              "More attention from the teacher.",
+              "Comfortable and friendly atmosphere.",
+              "Ability to perform exercises at your own pace."
             ]
           }
         ],
-        "closing": "Start discovering Pilates with Relaxdam Wellness Club! Take the first step towards a stronger, more flexible and more mindful body."
+        "closing": "Start getting to know Pilates with Relaxdam Body & Mind Studio! Take the first step towards a stronger, more flexible and more aware body."
       },
       {
-        "title": "Yoga: find balance between body and mind",
+        "title": "Yoga: Find balance between body and mind",
         "content": [
-          "In today's busy world, it is important to make time for yourself. Yoga is a wonderful way to slow down, restore inner balance and pay attention to your body. Combining movement, breathing and concentration helps create harmony between physical and emotional wellbeing."
+          "In today's world, full of rush and daily worries, it is important to find time for yourself. Yoga is a great way to slow down, regain inner balance, and pay attention to your body. The combination of movement, breathing and concentration helps to create harmony between the physical and emotional state."
         ],
         "sections": [
           {
             "heading": "What are the benefits of yoga?",
             "points": [
-              "Flexibility: regular practice gradually improves flexibility.",
-              "Inner calm: breathing exercises and concentration encourage relaxation.",
-              "Better balance: yoga poses develop balance and coordination.",
-              "Stronger muscles: many yoga poses help strengthen the whole body.",
-              "Mindfulness: yoga teaches you to listen to your body and its needs."
+              "Flexibility: Regular practices help gradually improve the body's flexibility.",
+              "Inner peace: breathing exercises and concentration promote relaxation.",
+              "Better balance: Yoga poses develop balance and coordination.",
+              "Strengthening the muscles: Many asanas help to strengthen the muscles of the whole body.",
+              "Awareness: yoga teaches you to better feel your body and listen to your own needs."
             ]
           },
           {
             "heading": "Is yoga suitable for beginners?",
             "points": [
-              "Yes! No previous experience is needed to get started.",
-              "Exercises can be adapted to individual abilities.",
-              "Everyone can move at their own pace.",
-              "The most important thing is wanting to make time for yourself and your wellbeing."
+              "Yes! No previous experience is required to get started.",
+              "Exercises can be adapted to individual capabilities.",
+              "Each participant can move at his own pace.",
+              "The main thing is the desire to devote time to yourself and your well-being."
             ]
           },
           {
-            "heading": "Yoga at Relaxdam Wellness Club",
+            "heading": "Yoga at Relaxdam Body & Mind Studio",
             "points": [
               "Classes in small groups of up to 10 people.",
-              "A welcoming atmosphere for comfortable practice.",
-              "Personal attention from the instructor.",
-              "The opportunity to combine yoga with massage and other wellness treatments."
+              "Cozy atmosphere for comfortable practice.",
+              "The teacher's attention to each participant.",
+              "Ability to combine yoga with massage and other body care activities."
             ]
           }
         ],
-        "closing": "Give yourself time for harmony and renewal. Join yoga classes at Relaxdam Wellness Club and discover the pleasure of mindful movement."
+        "closing": "Give yourself time for harmony and restoration. Join a yoga class at Relaxdam Body & Mind Studio and discover the pleasure of conscious movement."
       },
       {
-        "title": "March Massage: A Fresh Start for Your Body",
+        "title": "March massage: a new beginning for your body",
         "content": [
-          "March is the perfect time to refresh your body and mind after the long winter months. As nature begins to awaken, massage therapy can help your body restore balance, improve circulation, and prepare for the active spring season."
+          "March is a great opportunity to pay more attention to yourself after the winter months. Massage helps to relax tense muscles, reduce the feeling of fatigue and give the body a pleasant feeling of lightness."
         ],
         "sections": [
           {
-            "heading": "Why massage is beneficial in March",
+            "heading": "Why should you pay attention to massage in the spring?",
             "points": [
-              "Helps the body transition from winter to spring with improved circulation and energy.",
-              "Relieves muscle stiffness caused by cold weather and reduced physical activity.",
-              "Supports the body’s natural detox and renewal processes."
+              "Helps relax muscles after a period of less physical activity.",
+              "Reduces the feeling of stiffness and tension in the body.",
+              "Creates an opportunity to rest and devote time to your own well-being."
             ]
           },
           {
-            "heading": "Key benefits of a spring massage",
+            "heading": "The main benefits of massage",
             "points": [
-              "Increased energy levels: Massage stimulates blood flow and helps you feel more active.",
-              "Reduced tension and fatigue: Relaxing techniques help release built-up stress from winter months.",
-              "Improved flexibility: Muscles become more relaxed and ready for increased activity."
+              "Relaxation: massage helps to reduce muscle tension.",
+              "Rest: a pleasant procedure helps to recover after a busy day.",
+              "Comfort: taking care of the body promotes a feeling of lightness and relaxation."
             ]
           },
           {
-            "heading": "Who should consider a March massage?",
+            "heading": "Who is massage suitable for?",
             "points": [
-              "People feeling tired or low on energy after winter.",
-              "Those experiencing muscle stiffness or body tension.",
-              "Anyone who wants to start the spring season feeling refreshed and balanced."
+              "For people who feel tired after winter.",
+              "Those who have tension or stiffness in the muscles.",
+              "For everyone who wants to take time for themselves and their well-being."
             ]
           }
         ],
-        "closing": "Welcome the new season with care — book your March massage and enjoy renewed energy, relaxation, and a lighter body."
+        "closing": "Meet the new season with self-care - book a massage at Relaxdam Body & Mind Studio."
       },
       {
-        "title": "Lymphatic Drainage Massage: Why Your Body Needs It",
+        "title": "Lymphatic drainage massage: care for lightness in the body",
         "content": [
-          "Lymphatic drainage massage is a gentle yet powerful technique that supports the body’s natural detoxification process. It is especially beneficial for those who experience swelling, fatigue, or a feeling of heaviness in the body."
+          "Lymphatic drainage massage is a delicate technique aimed at supporting lymphatic flow and reducing the feeling of puffiness and heaviness. The procedure helps to relax and feel more comfortable in your own body."
         ],
         "sections": [
           {
             "heading": "What is lymphatic drainage massage?",
             "points": [
-              "A soft and rhythmic massage technique focused on stimulating the lymphatic system.",
-              "Helps the body eliminate toxins and excess fluid naturally.",
-              "Unlike deep tissue massage, it uses light pressure and slow movements."
+              "Delicate and rhythmic massage technique.",
+              "Aimed at supporting the natural movement of lymph.",
+              "It is performed with soft movements taking into account individual needs."
             ]
           },
           {
-            "heading": "Key benefits of lymphatic drainage massage",
+            "heading": "Features of the procedure",
             "points": [
-              "Reduced swelling and water retention: Especially helpful for legs, arms, and face.",
-              "Improved immune function: Supports the body’s natural defense mechanisms.",
-              "Enhanced circulation: Promotes better flow of lymph and blood.",
-              "Feeling of lightness and relaxation: Many clients notice immediate relief and comfort."
+              "Helps to reduce the feeling of puffiness.",
+              "Promotes a feeling of lightness in the body.",
+              "Helps to relax and take time for yourself."
             ]
           },
           {
-            "heading": "Who is this massage recommended for?",
+            "heading": "Who can it suit?",
             "points": [
-              "People with a sedentary lifestyle or long hours of sitting.",
-              "Those experiencing swelling, bloating, or tired legs.",
-              "Anyone looking for gentle body detox and overall wellness support."
+              "For those who feel heaviness in their legs.",
+              "People who lead a sedentary lifestyle.",
+              "For those who want to pay attention to their well-being."
             ]
           }
         ],
-        "closing": "Treat your body with care and balance — book a lymphatic drainage massage and experience deep, natural renewal."
+        "closing": "Give your body care and comfort. Sign up for a lymphatic drainage massage at Relaxdam Body & Mind Studio."
       },
       {
-        "title": "Benefits of Relaxation Massage",
+        "title": "Benefits of relaxation massage",
         "content": [
-          "In today's world, we are often exposed to stress and fatigue. Relaxation massage is an excellent way to relieve tension and find harmony within yourself."
+          "In today's world, we often face stress, hurry and fatigue. Relaxation massage is an opportunity to stop, relax and take time for your own recovery."
         ],
         "sections": [
           {
             "heading": "What are the benefits of relaxation massage?",
             "points": [
-              "Stress reduction: Gentle movements and a relaxing atmosphere help lower stress hormones such as cortisol.",
-              "Improved sleep quality: Massage promotes deep relaxation, making sleep more peaceful and restorative.",
-              "Strengthened immunity: Regular massage can enhance the body's resilience to illnesses by improving blood circulation.",
-              "Pain relief: It is an effective way to reduce muscle tension and alleviate back or leg pain."
+              "Reduce tension: gentle massaging movements help relax muscles.",
+              "Rest: the procedure creates conditions for deep relaxation.",
+              "Comfort: massage helps to distract from everyday worries.",
+              "Time for yourself: this is an opportunity to regain strength and improve your own well-being."
             ]
           },
           {
-            "heading": "When should you consider a relaxation massage?",
+            "heading": "When should you choose a relaxation massage?",
             "points": [
-              "If you feel stressed and excessively fatigued.",
-              "If you have experienced intense physical activity.",
-              "For prevention and simply for pleasure!"
+              "If you feel stressed or tired.",
+              "After a busy working day.",
+              "After physical activity, when you want to relax.",
+              "Just when you want to take time for yourself."
             ]
           }
         ],
-        "closing": "Book a relaxation massage session today and feel the difference!"
+        "closing": "Sign up for a relaxation massage at Relaxdam Body & Mind Studio and give yourself time to relax."
       },
       {
-        "title": "Five Reasons Why Massage Is Not a Luxury but a Necessity",
+        "title": "Five reasons why massage is an important part of self-care",
         "content": [
-          "The modern rhythm of life sets its own rules: constant rush, stress, working at the computer, and lack of rest. In such circumstances, taking care of health becomes more important than ever. One way to keep your body and mind in harmony is through massage."
+          "The modern rhythm of life is often accompanied by haste, stress, computer work and lack of rest. In such conditions, it is important to find time to recover and take care of your own well-being. Massage can be a pleasant part of such care."
         ],
         "sections": [
           {
-            "heading": "Why is massage important?",
+            "heading": "Why should you pay attention to massage?",
             "points": [
-              "Stress relief and improved mood: Massage helps you relax, reduce cortisol levels, and boost endorphin production.",
-              "Pain and tension relief: Effective for back, neck, or joint pain, and also helps muscles recover after strain.",
-              "Improved body functioning: Stimulates blood circulation, lymphatic drainage, and metabolic processes, positively affecting overall health.",
-              "Energy boost and increased productivity: Better blood flow leads to vitality and enhances the body's overall tone.",
-              "Time for yourself: It's an opportunity to rest, relax, and restore your internal resources."
+              "Relaxation: Massage helps to reduce muscle tension and make you feel calm.",
+              "Comfort: Massage techniques can ease the feeling of stiffness after being in one position for a long time.",
+              "Recovery: the procedure helps to relax after physical exertion.",
+              "Time for yourself: massage gives an opportunity to take a break in the busy rhythm of life.",
+              "Taking care of your body: regular attention to your own well-being helps you feel better about your needs."
             ]
           },
           {
-            "heading": "Who will benefit from massage?",
+            "heading": "Who can massage?",
             "points": [
-              "Those who often experience stress or fatigue.",
-              "People who spend a lot of time at the computer or in one position.",
-              "Anyone who cares about their health and wants to feel better."
+              "Those who often feel stressed or tired.",
+              "For people who spend a lot of time at the computer or in one position.",
+              "For those who do sports and want to relax their muscles.",
+              "For everyone who appreciates rest and self-care."
             ]
           }
         ],
-        "closing": "Don’t postpone taking care of yourself! Book a massage session today and feel the difference."
+        "closing": "Don't put off taking care of yourself! Sign up for a massage at Relaxdam Body & Mind Studio and find time for your own comfort."
       }
     ],
-    "closing_note": "Stay tuned for updates and share articles with your friends! Your health and comfort are our priority."
-  },
-  "pilatesTitle": "Pilates",
-  "pilatesDescription": "Pilates is an effective way to strengthen your muscles, improve posture, develop flexibility and gain better control of your body. Our small group classes have up to 10 participants, allowing the instructor to give everyone personal attention. Suitable for beginners and experienced participants alike.",
-  "yogaTitle": "Yoga",
-  "yogaDescription": "Discover harmony between body and mind through yoga. Breathing practices, flowing movements and poses help develop flexibility, improve balance and find inner calm. Classes take place in small groups of up to 10 people in a peaceful, friendly atmosphere. Suitable for different experience levels.",
-  "groupClassesTitle": "Small group classes",
-  "groupClassesDescription": "We are currently forming Pilates and yoga groups of up to 10 participants. We value a personal approach: small groups mean more attention from the instructor, a welcoming atmosphere and the freedom to progress at your own pace.",
-  "pricelistTitle": "Price list"
+    "closing_note": "Follow the blog and share useful articles with your friends. Relaxdam Body & Mind Studio is a space for body care, movement and well-being."
+  }
 }

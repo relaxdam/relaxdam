@@ -117,6 +117,28 @@
     <div class="container">      
       <h2 class="section-title">{{servicesTitle}}</h2>
       <div class="services-boxes">
+        <div class="service-box service-box-big">
+          <img
+            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=300&q=85"
+            alt="Pilates workout in a bright fitness studio"
+            style="max-height: 400px; width: auto; height: auto; border-radius: 10px;"
+            loading="lazy" />
+          <div>
+            <h3>{{pilatesTitle}}</h3>
+            <p>{{pilatesDescription}}</p>
+          </div>
+        </div>
+        <div class="service-box service-box-big">
+          <img
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=300&q=85"
+            alt="Yoga practice in a peaceful studio"
+            style="max-height: 400px; width: auto; height: auto; border-radius: 10px;"
+            loading="lazy">
+          <div>
+            <h3>{{yogaTitle}}</h3>
+            <p>{{yogaDescription}}</p>
+          </div>
+        </div>
         <div class="service-box">
           <h3>{{classicMassageTitle}}</h3>
           <p>{{classicMassageDescription}}</p>
@@ -145,14 +167,6 @@
           <h3>{{therapeuticMassageTitle}}</h3>
           <p>{{therapeuticMassageDescription}}</p>
         </div>
-        <div class="service-box">
-          <h3>{{pilatesTitle}}</h3>
-          <p>{{pilatesDescription}}</p>
-        </div>
-        <div class="service-box">
-          <h3>{{yogaTitle}}</h3>
-          <p>{{yogaDescription}}</p>
-        </div>
         <div class="service-box group-classes-box">
           <h3>{{groupClassesTitle}}</h3>
           <p>{{groupClassesDescription}}</p>
@@ -168,6 +182,43 @@
   <div class="container">
     <h2 class="section-title">{{pricelistTitle}}</h2>
     <div class="pricing-grid">
+
+      <!-- PILATES -->
+      <div class="pricing-row">
+        <span class="service-name">{{pilatesTitle}}</span>
+        <span class="service-price">{{pilatesPackagePrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{pilatesSingleTitle}}</span>
+        <span class="service-price">{{pilatesSinglePrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{pilatesTrialTitle}}</span>
+        <span class="service-price">{{pilatesTrialPrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{individualPilatesTitle}}</span>
+        <span class="service-price">{{individualPilatesPrice}}</span>
+      </div>
+
+      <!-- YOGA -->
+      <div class="pricing-row">
+        <span class="service-name">{{yogaTitle}}</span>
+        <span class="service-price">{{yogaPackagePrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{yogaSingleTitle}}</span>
+        <span class="service-price">{{yogaSinglePrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{yogaTrialTitle}}</span>
+        <span class="service-price">{{yogaTrialPrice}}</span>
+      </div>
+      <div class="pricing-row">
+        <span class="service-name">{{individualYogaTitle}}</span>
+        <span class="service-price">{{individualYogaPrice}}</span>
+      </div>
+
       <div class="pricing-row">
         <span class="service-name">{{classicMassageTitle}}</span>
         <span class="service-price">{{classicMassagePrice}}</span>

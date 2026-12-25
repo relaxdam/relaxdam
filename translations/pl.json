@@ -1,282 +1,297 @@
 {
-  "lang": "pl",
-  "logo": "Relaxdam Wellness Club",
+  "lang": "Wielka Brytania",
+  "logo": "Relaxdam Studio Ciała i Umysłu",
   "navigation": "Nawigacja",
-  "title": "Relaxdam Wellness Club – przestrzeń zdrowia i harmonii",
-  "description": "Relaxdam Wellness Club w Dordrecht to przyjazne miejsce, w którym zadbasz o ciało i dobre samopoczucie. Oferujemy masaże, pilates, jogę i relaks w ciepłej atmosferze. Odkryj z nami swoją drogę do równowagi!",
-  "headerImgAlt": "Ręce wykonujące relaksujący masaż pleców w ciepłej atmosferze z delikatnym, rozproszonym światłem w tle.",
-  "parallaxImgAlt": "Relaksujący masaż",
-  "header": "Relaxdam – Twoja przestrzeń zdrowia, ruchu i relaksu",
-  "info1": "Relaxdam Wellness Club to miejsce, w którym dbanie o siebie staje się przyjemną częścią codzienności. Stworzyliśmy przestrzeń, w której możesz odzyskać siły, odprężyć się i poświęcić uwagę swojemu ciału. Nasza oferta łączy profesjonalne masaże z zajęciami pilatesu i jogi.",
-  "info2": "Wierzymy, że prawdziwe dobre samopoczucie zaczyna się od równowagi ciała i umysłu. Dlatego oferujemy zarówno indywidualne zabiegi, jak i zajęcia w małych grupach, w których każdy może czuć się swobodnie i otrzymać indywidualne wskazówki instruktora.",
-  "info3": "Zapraszamy do Relaxdam Wellness Club – miejsca, w którym ruch spotyka się z relaksem, a dbanie o siebie staje się stylem życia.",
-  "servicesTitle": "Nasze usługi i zajęcia",
-  "classicMassageTitle": "Klasyczny masaż",
-  "classicMassageDescription": "Doświadcz tradycyjnego masażu, który pomaga złagodzić napięcie mięśni, poprawić krążenie i zapewnić ogólne odprężenie. Idealny wybór dla tych, którzy chcą uwolnić się od codziennego stresu.",
+  "title": "Relaxdam Studio Ciała i Umysłu",
+  "description": "Relaxdam Body & Mind Studio w Dordrechcie to przestrzeń do profesjonalnego masażu, pilatesu i jogi. Łączymy pielęgnację ciała, uważny ruch i regenerację, aby pomóc Ci poczuć się lepiej każdego dnia.",
+  "headerImgAlt": "Relaksacyjny masaż pleców w przytulnej atmosferze.",
+  "parallaxImgAlt": "Profesjonalny masaż relaksacyjny i regeneracyjny.",
+  "header": "Przestrzeń pielęgnacji ciała, ruchu i wewnętrznej równowagi",
+  "info1": "Relaxdam Body & Mind Studio to przestrzeń stworzona z myślą o Twoim ciele i dobrym samopoczuciu. Oferujemy profesjonalne masaże, pilates i zajęcia jogi, pomagające przywrócić siły, rozładować napięcie oraz utrzymać aktywny i zdrowy tryb życia.",
+  "info2": "Wierzymy, że dobre zdrowie zaczyna się od równowagi pomiędzy aktywnością fizyczną a odpoczynkiem. Dlatego łączymy indywidualne podejście do każdego klienta, profesjonalny masaż i zajęcia w małych grupach, gdzie każdy może czuć się komfortowo i otrzymać należytą uwagę.",
+  "info3": "Zapraszamy do Relaxdam Body & Mind Studio — miejsca, w którym profesjonalny masaż łączy się ze świadomym ruchem, a dbanie o siebie staje się przyjemną częścią życia.",
+  "servicesTitle": "Nasze usługi",
+  "classicMassageTitle": "Masaż klasyczny",
+  "classicMassageDescription": "Masaż klasyczny pomaga rozluźnić napięte mięśnie, zmniejszyć zmęczenie i poprawić ogólne samopoczucie. Świetny wybór dla tych, którzy chcą zregenerować siły po pracowitym dniu i znaleźć czas dla siebie.",
   "facialMassageTitle": "Masaż twarzy",
-  "facialMassageDescription": "Kojący masaż twarzy, który pomaga zmniejszyć napięcie, poprawić krążenie krwi i odmłodzić skórę. Idealny dla osób szukających relaksu i odświeżenia dla twarzy i umysłu.",
+  "facialMassageDescription": "Delikatny masaż twarzy pomaga rozluźnić mięśnie, złagodzić napięcie i poprawić krążenie krwi. Przyjemny zabieg zapewniający pielęgnację, relaks i świeży wygląd.",
   "relaxationMassageTitle": "Masaż relaksacyjny",
-  "relaxationMassageDescription": "Nasz masaż relaksacyjny koncentruje się na głębokim odprężeniu, pomagając uwolnić stres i poprawić jasność umysłu. Doskonały wybór na zakończenie intensywnego dnia.",
+  "relaxationMassageDescription": "Miękkie techniki masażu pomagają się zrelaksować, odpuścić codzienne zmartwienia i przywrócić wewnętrzną równowagę. Idealny sposób na zapewnienie sobie spokoju i odpoczynku.",
   "footMassageTitle": "Masaż stóp",
-  "footMassageDescription": "Terapia masażu stóp, która łagodzi napięcie i poprawia krążenie. Idealna dla osób spędzających cały dzień na nogach lub każdego, kto szuka relaksującej ucieczki.",
+  "footMassageDescription": "Masaż stóp pomaga złagodzić zmęczenie i napięcie po długim staniu lub chodzeniu. To przyjemny zabieg, który daje uczucie lekkości i komfortu.",
   "antiCelluliteMassageTitle": "Masaż antycellulitowy",
-  "antiCelluliteMassageDescription": "Ukierunkowany masaż poprawiający strukturę skóry, pobudzający krążenie i redukujący widoczność cellulitu. Idealny do modelowania sylwetki i poprawy jędrności skóry.",
-  "lymphaticDrainageMassageTitle": "Masaż limfatyczny",
-  "lymphaticDrainageMassageDescription": "Delikatna technika masażu wspierająca układ limfatyczny, redukująca obrzęki, wspomagająca detoksykację organizmu i poprawę samopoczucia. Idealny dla osób szukających lekkości i równowagi.",
+  "antiCelluliteMassageDescription": "Specjalna technika masażu mająca na celu poprawę wyglądu i elastyczności skóry, pobudzenie krążenia krwi oraz leczenie problematycznych miejsc. Procedura dobierana jest z uwzględnieniem indywidualnych potrzeb.",
+  "lymphaticDrainageMassageTitle": "Masaż drenażem limfatycznym",
+  "lymphaticDrainageMassageDescription": "Delikatna technika masażu mająca na celu wspomaganie przepływu limfy oraz zmniejszenie uczucia obrzęków i ciężkości. Pomaga poczuć lekkość i komfort w ciele.",
   "therapeuticMassageTitle": "Masaż leczniczy",
-  "therapeuticMassageDescription": "Masaż leczniczy skoncentrowany na łagodzeniu bólu mięśni, napięcia i dolegliwości fizycznych. Dostosowany indywidualnie, wspiera regenerację i poprawę mobilności.",
-  "pricelistTitle": "Cennik",
-  "classicMassagePrice": "30 EUR za 30 min, 55 EUR za 60 min",
-  "facialMassagePrice": "30 EUR za 30 min, 60 EUR za 60 min",
-  "relaxationMassagePrice": "30 EUR za 30 min, 55 EUR za 60 min",
-  "footMassagePrice": "25 EUR za 30 min, 45 EUR za 60 min",
-  "antiCelluliteMassagePrice": "35 EUR za 30 min, 65 EUR za 60 min",
-  "lymphaticDrainageMassagePrice": "40 EUR za 30 min, 70 EUR za 60 min",
-  "therapeuticMassagePrice": "45 EUR za 30 min, 75 EUR za 60 min",
-  "nameLabel": "Imię",
-  "namePlaceholder": "Twoje imię",
-  "emailLabel": "Email",
-  "emailPlaceholder": "Twój adres email",
+  "therapeuticMassageDescription": "Masaż mający na celu pracę z napięciem mięśniowym i dyskomfortem fizycznym. Technikę i intensywność dobieramy indywidualnie do potrzeb klienta.",
+  "pilatesTitle": "Pilates",
+  "pilatesDescription": "Pilates to system ćwiczeń, który pomaga wzmocnić mięśnie, poprawić postawę, rozwinąć elastyczność i kontrolę nad ciałem. Zajęcia grupowe prowadzimy w małych, maksymalnie 10-osobowych grupach, co pozwala lektorowi poświęcić uwagę każdemu uczestnikowi. Zajęcia są odpowiednie zarówno dla osób początkujących, jak i tych, które mają już doświadczenie.",
+  "yogaTitle": "Joga",
+  "yogaDescription": "Joga łączy w sobie ruch, oddychanie i koncentrację, pomagając rozwijać elastyczność, równowagę i lepsze wyczucie własnego ciała. Zajęcia odbywają się w małych, maksymalnie 10-osobowych grupach, w spokojnej i przyjaznej atmosferze. Praktyka jest odpowiednia dla różnych poziomów szkolenia.",
+  "groupClassesTitle": "Lekcje w małych grupach",
+  "groupClassesDescription": "Tworzymy małe grupy pilates i jogi liczące do 10 osób. Ten format pozwala poświęcić każdemu więcej uwagi, stworzyć komfortową atmosferę i pomóc uczestnikom rozwijać się we własnym tempie.",
+  "pricelistTitle": "Nasze ceny",
+  "pilatesSingleTitle": "Pilates to czynność jednorazowa",
+  "pilatesTrialTitle": "Pilates to zajęcia próbne",
+  "yogaSingleTitle": "Joga to czynność jednorazowa",
+  "yogaTrialTitle": "Joga to zajęcia próbne",
+  "pilatesPackagePrice": "55 € za 4 zajęcia",
+  "pilatesSinglePrice": "15 € za jedną sesję",
+  "pilatesTrialPrice": "Bezpłatny",
+  "yogaPackagePrice": "52 € za 4 zajęcia",
+  "yogaSinglePrice": "15 € za jedną sesję",
+  "yogaTrialPrice": "Bezpłatny",
+  "individualPilatesTitle": "Indywidualne zajęcia Pilates",
+  "individualPilatesPrice": "80 € za lekcję",
+  "individualYogaTitle": "Indywidualne zajęcia jogi",
+  "individualYogaPrice": "80 € za lekcję",
+  "classicMassagePrice": "30 € za 30 minut, 55 € za 60 minut",
+  "facialMassagePrice": "30 € za 30 minut, 60 € za 60 minut",
+  "relaxationMassagePrice": "30 € za 30 minut, 55 € za 60 minut",
+  "footMassagePrice": "25 € za 30 minut, 45 € za 60 minut",
+  "antiCelluliteMassagePrice": "35 € za 30 minut, 65 € za 60 minut",
+  "lymphaticDrainageMassagePrice": "40 € za 30 minut, 70 € za 60 minut",
+  "therapeuticMassagePrice": "45 € za 30 minut, 75 € za 60 minut",
+  "nameLabel": "Nazwa",
+  "namePlaceholder": "twoje imię",
+  "emailLabel": "E-mail",
+  "emailPlaceholder": "Twój adres e-mail",
   "phoneLabel": "Telefon",
   "phonePlaceholder": "06.......",
   "preferredDateLabel": "Preferowana data",
-  "timeSlotLabel": "Godzina",
-  "submitButtonText": "Wyślij",
-  "customerFeedback": "Opinie klientów",
-  "leaveAFeedback": "Zostaw opinię",
-  "contactUs": "Skontaktuj się z nami",
+  "timeSlotLabel": "Preferowany czas",
+  "submitButtonText": "Wysłać",
+  "customerFeedback": "Recenzje klientów",
+  "leaveAFeedback": "Zostaw recenzję",
+  "contactUs": "Łączność",
   "addressLabel": "Adres",
-  "googleMapsLabel": "Znajdź nas na Google Maps",
+  "googleMapsLabel": "Znajdź nas na Mapach Google",
   "viewLocation": "Zobacz lokalizację",
   "languageSelectorTitle": "Wybierz język",
-  "currentLanguage": "Polski",
-  "titleEnglish": "Angielski",
-  "titleDutch": "Niderlandzki",
-  "titleUkrainian": "Ukraiński",
-  "titleRussian": "Rosyjski",
+  "currentLanguage": "ukraiński",
+  "titleEnglish": "angielski",
+  "titleDutch": "Holenderski",
+  "titleUkrainian": "ukraiński",
+  "titleRussian": "rosyjski",
   "titlePolish": "Polski",
-  "aboutUsId": "o-nas",
+  "aboutUsId": "o nas",
   "aboutUs": "O nas",
-  "servicesId": "uslugi",
+  "servicesId": "usługi",
   "services": "Usługi",
   "pricelistId": "cennik",
-  "pricelist": "Cennik",
-  "reviewsId": "opinie",
-  "reviews": "Opinie",
-  "contactId": "kontakt",
-  "contact": "Kontakt",
-  "bookNowId": "zarezerwuj",
-  "bookNow": "Zarezerwuj",
+  "pricelist": "Ceny",
+  "reviewsId": "recenzje",
+  "reviews": "Recenzje",
+  "contactId": "łączność",
+  "contact": "Łączność",
+  "bookNowId": "zarezerwować",
+  "bookNow": "Zapisać się",
   "phone": "+31 6 82332281",
   "phone_tel": "+31682332281",
   "address": "Hellingen 21, 3311 GZ Dordrecht",
   "blog": {
     "blog": "Blog",
-    "title": "Blog Relaxdam Wellness Club",
-    "subtitle": "Twój przewodnik po świecie masażu i wellness",
-    "intro": "Witaj na naszej stronie blogowej! Znajdziesz tu pomocne wskazówki dotyczące samoopieki, informacje o różnych rodzajach masażu oraz sekrety relaksu dla nowoczesnego tempa życia.",
+    "title": "Blog Relaxdam Body & Mind Studio",
+    "subtitle": "Przydatne wskazówki dotyczące masażu, pilates, jogi i samoopieki",
+    "intro": "Witamy na blogu Relaxdam Body & Mind Studio! Tutaj dzielimy się przydatnymi informacjami na temat masażu, pilates, jogi i zdrowych nawyków. Dowiedz się więcej o możliwościach pielęgnacji ciała, uważnego ruchu i regeneracji.",
     "articles": [
       {
         "title": "Pilates: sekret silnego ciała, dobrej postawy i harmonii",
         "content": [
-          "Pilates to coś więcej niż zwykłe ćwiczenia. To system treningowy, który pomaga wzmocnić mięśnie, poprawić postawę, rozwinąć elastyczność i lepiej poczuć własne ciało. Dzięki połączeniu kontrolowanych ruchów, prawidłowego oddychania i koncentracji pilates jest odpowiedni dla osób o różnym poziomie sprawności."
+          "Pilates to coś więcej niż tylko ćwiczenia. To system treningowy, który pomaga wzmocnić mięśnie, poprawić postawę, rozwinąć elastyczność i nauczyć się lepiej czuć własne ciało. Dzięki połączeniu kontrolowanych ruchów, prawidłowego oddychania i koncentracji, Pilates jest odpowiedni dla osób o różnym poziomie sprawności fizycznej."
         ],
         "sections": [
           {
             "heading": "Dlaczego warto spróbować pilatesu?",
             "points": [
-              "Silniejsze mięśnie: ćwiczenia pomagają wzmacniać mięśnie brzucha, pleców i całego ciała.",
-              "Lepsza postawa: regularne zajęcia wspierają prawidłową postawę i kontrolę nad ciałem.",
-              "Elastyczność i mobilność: płynne ruchy pomagają poprawić ruchomość stawów i elastyczność mięśni.",
-              "Kontrola i równowaga: pilates rozwija koordynację, równowagę i świadomość ruchu.",
-              "Mniej napięcia: koncentracja na oddechu i ruchu pomaga oderwać się od codziennego stresu."
+              "Silne mięśnie: Ćwiczenia pomagają wzmocnić mięśnie brzucha, pleców i całego ciała.",
+              "Lepsza postawa: Regularne ćwiczenia pomagają rozwinąć dobrą postawę i kontrolę nad ciałem.",
+              "Elastyczność i mobilność: Płynne ruchy pomagają poprawić mobilność stawów i elastyczność mięśni.",
+              "Kontrola i równowaga: Pilates rozwija koordynację, równowagę i świadomość ruchów.",
+              "Odstresowanie: Skoncentrowanie się na oddychaniu i ruchu pomaga odwrócić uwagę od codziennego stresu."
             ]
           },
           {
-            "heading": "Dla kogo jest pilates?",
+            "heading": "Dla kogo przeznaczony jest Pilates?",
             "points": [
-              "Dla osób, które chcą wzmocnić mięśnie i poprawić kondycję.",
-              "Dla osób spędzających dużo czasu w pozycji siedzącej.",
-              "Dla początkujących, którzy szukają komfortowego sposobu na rozpoczęcie ćwiczeń.",
-              "Dla każdego, kto chce połączyć aktywność fizyczną z troską o siebie."
+              "Dla tych, którzy chcą wzmocnić mięśnie i poprawić swoją kondycję fizyczną.",
+              "Dla osób, które dużo czasu spędzają w pozycji siedzącej.",
+              "Dla początkujących, którzy szukają wygodnego sposobu na rozpoczęcie treningu.",
+              "Dla tych, którzy chcą połączyć aktywność fizyczną z dbaniem o siebie."
             ]
           },
           {
             "heading": "Dlaczego wybieramy małe grupy?",
             "points": [
-              "Do 10 uczestników w grupie.",
-              "Więcej indywidualnej uwagi instruktora.",
+              "W grupie maksymalnie 10 uczestników.",
+              "Więcej uwagi ze strony nauczyciela.",
               "Komfortowa i przyjazna atmosfera.",
-              "Możliwość ćwiczenia we własnym tempie."
+              "Możliwość wykonywania ćwiczeń we własnym tempie."
             ]
           }
         ],
-        "closing": "Rozpocznij swoją przygodę z pilatesem razem z Relaxdam Wellness Club! Zrób pierwszy krok w stronę silniejszego, bardziej elastycznego i świadomego ciała."
+        "closing": "Zacznij poznawać Pilates z Relaxdam Body & Mind Studio! Zrób pierwszy krok w kierunku silniejszego, bardziej elastycznego i bardziej świadomego ciała."
       },
       {
-        "title": "Joga: znajdź równowagę między ciałem a umysłem",
+        "title": "Joga: znajdź równowagę pomiędzy ciałem i umysłem",
         "content": [
-          "We współczesnym świecie pełnym pośpiechu i codziennych obowiązków bardzo ważne jest znalezienie czasu dla siebie. Joga to doskonały sposób, aby zwolnić tempo, odzyskać wewnętrzną równowagę i poświęcić uwagę swojemu ciału. Połączenie ruchu, oddechu i koncentracji pomaga osiągnąć harmonię fizyczną i emocjonalną."
+          "W dzisiejszym świecie, pełnym pośpiechu i codziennych zmartwień, ważne jest, aby znaleźć czas dla siebie. Joga to świetny sposób na zwolnienie tempa, odzyskanie wewnętrznej równowagi i skupienie uwagi na swoim ciele. Połączenie ruchu, oddychania i koncentracji pomaga stworzyć harmonię pomiędzy stanem fizycznym i emocjonalnym."
         ],
         "sections": [
           {
-            "heading": "Jakie korzyści daje joga?",
+            "heading": "Jakie są zalety jogi?",
             "points": [
-              "Elastyczność: regularna praktyka stopniowo poprawia elastyczność ciała.",
-              "Wewnętrzny spokój: ćwiczenia oddechowe i koncentracja sprzyjają relaksacji.",
+              "Elastyczność: Regularne praktyki pomagają stopniowo poprawiać elastyczność ciała.",
+              "Wewnętrzny spokój: ćwiczenia oddechowe i koncentracja sprzyjają relaksowi.",
               "Lepsza równowaga: pozycje jogi rozwijają równowagę i koordynację.",
-              "Wzmocnienie mięśni: wiele asan pomaga wzmacniać mięśnie całego ciała.",
-              "Uważność: joga uczy lepiej odczuwać ciało i słuchać jego potrzeb."
+              "Wzmocnienie mięśni: Wiele asan pomaga wzmocnić mięśnie całego ciała.",
+              "Świadomość: joga uczy lepszego odczuwania swojego ciała i słuchania własnych potrzeb."
             ]
           },
           {
             "heading": "Czy joga jest odpowiednia dla początkujących?",
             "points": [
-              "Tak! Aby zacząć, nie potrzeba wcześniejszego doświadczenia.",
+              "Tak! Aby rozpocząć, nie jest wymagane żadne wcześniejsze doświadczenie.",
               "Ćwiczenia można dostosować do indywidualnych możliwości.",
-              "Każdy uczestnik może ćwiczyć we własnym tempie.",
-              "Najważniejsza jest chęć poświęcenia czasu sobie i swojemu samopoczuciu."
+              "Każdy uczestnik może poruszać się we własnym tempie.",
+              "Najważniejsze jest chęć poświęcenia czasu sobie i swojemu dobremu samopoczuciu."
             ]
           },
           {
-            "heading": "Joga w Relaxdam Wellness Club",
+            "heading": "Joga w Studio Relaxdam Body & Mind",
             "points": [
               "Zajęcia w małych grupach do 10 osób.",
-              "Przytulna atmosfera sprzyjająca komfortowej praktyce.",
-              "Indywidualna uwaga instruktora dla każdego uczestnika.",
-              "Możliwość połączenia jogi z masażem i innymi zabiegami wellness."
+              "Przytulna atmosfera zapewniająca komfortową praktykę.",
+              "Uwaga nauczyciela poświęcona każdemu uczestnikowi.",
+              "Możliwość połączenia jogi z masażem i innymi zajęciami pielęgnacyjnymi."
             ]
           }
         ],
-        "closing": "Podaruj sobie czas na harmonię i regenerację. Dołącz do zajęć jogi w Relaxdam Wellness Club i odkryj przyjemność świadomego ruchu."
+        "closing": "Daj sobie czas na harmonię i regenerację. Zapisz się na zajęcia jogi w Relaxdam Body & Mind Studio i odkryj przyjemność świadomego ruchu."
       },
       {
-        "title": "Marcowy masaż: świeży start dla Twojego ciała",
+        "title": "Masaż marcowy: nowy początek dla Twojego ciała",
         "content": [
-          "Marzec to idealny moment, aby odświeżyć ciało i umysł po długich zimowych miesiącach. Gdy natura zaczyna się budzić, masaż pomaga przywrócić równowagę organizmu, poprawić krążenie i przygotować ciało na aktywną wiosnę."
+          "Marzec to świetna okazja, aby po zimowych miesiącach poświęcić więcej uwagi sobie. Masaż pomaga rozluźnić napięte mięśnie, zmniejszyć uczucie zmęczenia i nadać ciału przyjemne uczucie lekkości."
         ],
         "sections": [
           {
-            "heading": "Dlaczego masaż w marcu jest szczególnie korzystny",
+            "heading": "Dlaczego warto zwrócić uwagę na masaż wiosną?",
             "points": [
-              "Pomaga organizmowi płynnie przejść z zimy do wiosny, zwiększając energię i poprawiając krążenie.",
-              "Łagodzi sztywność mięśni spowodowaną zimnem i mniejszą aktywnością fizyczną.",
-              "Wspiera naturalne procesy oczyszczania i regeneracji organizmu."
+              "Pomaga rozluźnić mięśnie po okresie mniejszej aktywności fizycznej.",
+              "Zmniejsza uczucie sztywności i napięcia w ciele.",
+              "Stwarza okazję do odpoczynku i poświęcenia czasu dla własnego dobrego samopoczucia."
             ]
           },
           {
-            "heading": "Najważniejsze korzyści masażu wiosennego",
+            "heading": "Główne zalety masażu",
             "points": [
-              "Więcej energii: masaż pobudza krążenie krwi i dodaje witalności.",
-              "Mniej napięcia i zmęczenia: techniki relaksacyjne pomagają uwolnić nagromadzony stres.",
-              "Lepsza elastyczność: mięśnie stają się bardziej rozluźnione i gotowe na większą aktywność."
+              "Relaksacja: masaż pomaga zmniejszyć napięcie mięśni.",
+              "Odpoczynek: przyjemny zabieg pomaga zregenerować siły po pracowitym dniu.",
+              "Komfort: pielęgnacja ciała sprzyja poczuciu lekkości i relaksu."
             ]
           },
           {
-            "heading": "Dla kogo polecany jest marcowy masaż?",
+            "heading": "Dla kogo przeznaczony jest masaż?",
             "points": [
-              "Dla osób odczuwających zmęczenie po zimie.",
-              "Dla osób z napięciem mięśniowym lub sztywnością ciała.",
-              "Dla każdego, kto chce rozpocząć wiosnę z nową energią i równowagą."
+              "Dla osób zmęczonych po zimie.",
+              "Ci, którzy mają napięcie lub sztywność mięśni.",
+              "Dla wszystkich, którzy chcą mieć czas dla siebie i swojego dobrego samopoczucia."
             ]
           }
         ],
-        "closing": "Powitaj nowy sezon z troską o ciało — zarezerwuj marcowy masaż i poczuj więcej energii, relaksu i lekkości."
+        "closing": "Przywitaj nowy sezon z pielęgnacją siebie - zarezerwuj masaż w Relaxdam Body & Mind Studio."
       },
       {
-        "title": "Masaż limfatyczny – dlaczego Twoje ciało go potrzebuje",
+        "title": "Masaż drenażem limfatycznym: zadbaj o lekkość ciała",
         "content": [
-          "Masaż limfatyczny to delikatna, ale skuteczna technika wspierająca naturalne procesy detoksykacji organizmu. Jest szczególnie polecany osobom odczuwającym obrzęki, zmęczenie lub ciężkość ciała."
+          "Masaż drenażem limfatycznym jest delikatną techniką mającą na celu wspomaganie przepływu limfy oraz zmniejszenie uczucia obrzęków i ciężkości. Zabieg pomaga zrelaksować się i poczuć się bardziej komfortowo we własnym ciele."
         ],
         "sections": [
           {
-            "heading": "Czym jest masaż limfatyczny?",
+            "heading": "Na czym polega masaż drenażu limfatycznego?",
             "points": [
-              "Delikatna i rytmiczna technika pobudzająca układ limfatyczny.",
-              "Pomaga usuwać toksyny i nadmiar płynów.",
-              "Wykonywany z lekkim naciskiem i spokojnym tempem."
+              "Delikatna i rytmiczna technika masażu.",
+              "Ma na celu wspieranie naturalnego ruchu limfy.",
+              "Wykonywany jest miękkimi ruchami z uwzględnieniem indywidualnych potrzeb."
             ]
           },
           {
-            "heading": "Najważniejsze korzyści",
+            "heading": "Cechy procedury",
             "points": [
-              "Redukcja obrzęków i zatrzymania wody.",
-              "Wzmocnienie odporności.",
-              "Poprawa krążenia krwi i limfy.",
-              "Uczucie lekkości i głębokiego relaksu."
+              "Pomaga zmniejszyć uczucie obrzęków.",
+              "Wspomaga uczucie lekkości w ciele.",
+              "Pomaga się zrelaksować i znaleźć czas dla siebie."
             ]
           },
           {
-            "heading": "Dla kogo polecany?",
+            "heading": "Komu może odpowiadać?",
             "points": [
-              "Osób prowadzących siedzący tryb życia.",
-              "Osób z opuchniętymi nogami lub uczuciem ciężkości.",
-              "Każdego, kto dba o zdrowie i dobre samopoczucie."
+              "Dla tych, którzy czują ciężkość w nogach.",
+              "Osoby prowadzące siedzący tryb życia.",
+              "Dla tych, którzy chcą zwracać uwagę na swoje dobre samopoczucie."
             ]
           }
         ],
-        "closing": "Zadbaj o swoje ciało i równowagę — umów się na masaż limfatyczny już dziś."
+        "closing": "Podaruj swojemu ciału pielęgnację i komfort. Zapisz się na masaż drenażem limfatycznym w Relaxdam Body & Mind Studio."
       },
       {
         "title": "Korzyści z masażu relaksacyjnego",
         "content": [
-          "W dzisiejszym świecie często jesteśmy narażeni na stres i zmęczenie. Masaż relaksacyjny to doskonały sposób na uwolnienie napięcia i znalezienie harmonii w sobie."
+          "W dzisiejszym świecie często spotykamy się ze stresem, pośpiechem i zmęczeniem. Masaż relaksacyjny jest okazją do zatrzymania się, odprężenia i chwili na własną regenerację."
         ],
         "sections": [
           {
-            "heading": "Jakie są korzyści z masażu relaksacyjnego?",
+            "heading": "Jakie są zalety masażu relaksacyjnego?",
             "points": [
-              "Redukcja stresu: Łagodne ruchy i relaksująca atmosfera pomagają obniżyć poziom hormonów stresu, takich jak kortyzol.",
-              "Poprawa jakości snu: Masaż sprzyja głębokiemu relaksowi, sprawiając, że sen staje się spokojniejszy i regenerujący.",
-              "Wzmocnienie odporności: Regularny masaż może zwiększyć odporność organizmu na choroby, poprawiając krążenie krwi.",
-              "Łagodzenie bólu: Jest to efektywny sposób na zmniejszenie napięcia mięśniowego i złagodzenie bólu pleców lub nóg."
+              "Zmniejsz napięcie: delikatne ruchy masujące pomagają rozluźnić mięśnie.",
+              "Odpoczynek: zabieg stwarza warunki do głębokiego relaksu.",
+              "Komfort: masaż pomaga odwrócić uwagę od codziennych zmartwień.",
+              "Czas dla siebie: to szansa na odzyskanie sił i poprawę własnego samopoczucia."
             ]
           },
           {
-            "heading": "Kiedy warto rozważyć masaż relaksacyjny?",
+            "heading": "Kiedy wybrać masaż relaksacyjny?",
             "points": [
-              "Jeśli czujesz się zestresowany i nadmiernie zmęczony.",
-              "Jeśli przeszedłeś intensywną aktywność fizyczną.",
-              "Dla profilaktyki i po prostu dla przyjemności!"
+              "Jeśli czujesz się zestresowany lub zmęczony.",
+              "Po pracowitym dniu.",
+              "Po wysiłku fizycznym, gdy chcesz się zrelaksować.",
+              "Właśnie wtedy, gdy chcesz mieć czas dla siebie."
             ]
           }
         ],
-        "closing": "Zarezerwuj sesję masażu relaksacyjnego już dzisiaj i poczuj różnicę!"
+        "closing": "Zapisz się na masaż relaksacyjny w Relaxdam Body & Mind Studio i podaruj sobie chwilę relaksu."
       },
       {
-        "title": "Pięć powodów, dlaczego masaż to nie luksus, lecz konieczność",
+        "title": "Pięć powodów, dla których masaż jest ważną częścią dbania o siebie",
         "content": [
-          "Współczesne tempo życia narzuca swoje zasady: ciągły pośpiech, stres, praca przy komputerze i brak odpoczynku. W takich warunkach troska o zdrowie staje się ważniejsza niż kiedykolwiek. Jednym ze sposobów na utrzymanie harmonii ciała i ducha jest masaż."
+          "Współczesnemu rytmowi życia często towarzyszy pośpiech, stres, praca przy komputerze i brak odpoczynku. W takich warunkach ważne jest, aby znaleźć czas na regenerację i zadbać o własne samopoczucie. Masaż może być przyjemną częścią takiej pielęgnacji."
         ],
         "sections": [
           {
-            "heading": "Dlaczego masaż jest ważny?",
+            "heading": "Dlaczego warto zwrócić uwagę na masaż?",
             "points": [
-              "Zmniejszenie stresu i poprawa nastroju: Masaż pomaga się zrelaksować, obniżyć poziom kortyzolu i zwiększyć produkcję endorfin.",
-              "Ulga w bólu i napięciu: Skuteczny przy bólu pleców, szyi czy stawów, a także pomaga mięśniom zregenerować się po wysiłku.",
-              "Poprawa funkcjonowania organizmu: Stymuluje krążenie krwi, drenaż limfatyczny i procesy metaboliczne, co pozytywnie wpływa na ogólny stan zdrowia.",
-              "Zastrzyk energii i zwiększona produktywność: Lepsze krążenie krwi zapewnia witalność i podnosi ogólny tonus organizmu.",
-              "Czas dla siebie: To okazja do odpoczynku, relaksu i regeneracji swoich wewnętrznych zasobów."
+              "Relaks: Masaż pomaga zmniejszyć napięcie mięśni i daje poczucie spokoju.",
+              "Komfort: Techniki masażu mogą złagodzić uczucie sztywności po długim przebywaniu w jednej pozycji.",
+              "Regeneracja: zabieg pomaga zrelaksować się po wysiłku fizycznym.",
+              "Czas dla siebie: masaż daje możliwość wytchnienia od zabieganego rytmu życia.",
+              "Dbanie o swoje ciało: regularne zwracanie uwagi na własne samopoczucie pomaga poczuć się lepiej w zakresie swoich potrzeb."
             ]
           },
           {
-            "heading": "Dla kogo masaż?",
+            "heading": "Kto może wykonywać masaż?",
             "points": [
-              "Dla osób często odczuwających stres lub zmęczenie.",
-              "Dla tych, którzy spędzają dużo czasu przy komputerze lub w jednej pozycji.",
-              "Dla wszystkich, którzy dbają o swoje zdrowie i chcą czuć się lepiej."
+              "Ci, którzy często czują się zestresowani lub zmęczeni.",
+              "Dla osób spędzających dużo czasu przy komputerze lub w jednej pozycji.",
+              "Dla osób uprawiających sport i pragnących rozluźnić mięśnie.",
+              "Dla każdego, kto ceni sobie wypoczynek i dbanie o siebie."
             ]
           }
         ],
-        "closing": "Nie odkładaj troski o siebie! Zarezerwuj sesję masażu już dziś i poczuj różnicę."
+        "closing": "Nie odkładaj zadbania o siebie! Zapisz się na masaż w Relaxdam Body & Mind Studio i znajdź czas na własny komfort."
       }
     ],
-    "closing_note": "Śledź nasze aktualizacje i dziel się artykułami z przyjaciółmi! Twoje zdrowie i komfort są dla nas priorytetem."
-  },
-  "pilatesTitle": "Pilates",
-  "pilatesDescription": "Pilates to skuteczny sposób na wzmocnienie mięśni, poprawę postawy, rozwijanie elastyczności i lepszą kontrolę nad własnym ciałem. Zajęcia grupowe odbywają się w małych grupach do 10 osób, dzięki czemu instruktor może poświęcić uwagę każdemu uczestnikowi. Odpowiednie zarówno dla początkujących, jak i osób z doświadczeniem.",
-  "yogaTitle": "Joga",
-  "yogaDescription": "Odkryj harmonię ciała i umysłu dzięki jodze. Ćwiczenia oddechowe, płynne ruchy i pozycje pomagają rozwijać elastyczność, poprawiać równowagę i odnaleźć wewnętrzny spokój. Zajęcia odbywają się w małych grupach do 10 osób, w spokojnej i przyjaznej atmosferze. Odpowiednie dla osób na różnych poziomach zaawansowania.",
-  "groupClassesTitle": "Zajęcia w małych grupach",
-  "groupClassesDescription": "Obecnie tworzymy grupy pilatesu i jogi liczące maksymalnie 10 osób. Cenimy indywidualne podejście: małe grupy oznaczają więcej uwagi instruktora, przyjazną atmosferę i możliwość rozwijania się we własnym tempie."
+    "closing_note": "Obserwuj bloga i udostępniaj przydatne artykuły znajomym. Relaxdam Body & Mind Studio to przestrzeń pielęgnacji ciała, ruchu i dobrego samopoczucia."
+  }
 }
